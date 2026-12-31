@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 9,
+  "Content": [
+    {
+      "col_1_value": "A",
+      "col_2_value": "He is a teacher. (তিনি একজন শিক্ষক।)",
+      "col_3_value": null,
+      "source_1_text": "A",
+      "source_2_text": "He is a teacher.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "An",
+      "col_2_value": "She is an artist. (তিনি একজন শিল্পী।)",
+      "col_3_value": null,
+      "source_1_text": "An",
+      "source_2_text": "She is an artist.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The",
+      "col_2_value": "The sun rises in the east. (সূর্য পূর্ব দিকে ওঠে।)",
+      "col_3_value": null,
+      "source_1_text": "The",
+      "source_2_text": "The sun rises in the east.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "A — Consonant sound",
+      "col_2_value": "He bought a book. (সে একটি বই কিনেছে।)",
+      "col_3_value": null,
+      "source_1_text": "A — Consonant sound",
+      "source_2_text": "He bought a book.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "An — Vowel sound",
+      "col_2_value": "I ate an apple. (আমি একটি আপেল খেয়েছি।)",
+      "col_3_value": null,
+      "source_1_text": "An — Vowel sound",
+      "source_2_text": "I ate an apple.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "A — One",
+      "col_2_value": "She has a cat. (তার একটি বিড়াল আছে।)",
+      "col_3_value": null,
+      "source_1_text": "A — One",
+      "source_2_text": "She has a cat.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "An — One",
+      "col_2_value": "He is eating an orange. (সে একটি কমলা খাচ্ছে।)",
+      "col_3_value": null,
+      "source_1_text": "An — One",
+      "source_2_text": "He is eating an orange.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The — Specific person",
+      "col_2_value": "The man is my father. (লোকটি আমার বাবা।)",
+      "col_3_value": null,
+      "source_1_text": "The — Specific person",
+      "source_2_text": "The man is my father.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The — Specific thing",
+      "col_2_value": "The book on the table is mine. (টেবিলের ওপরের বইটি আমার।)",
+      "col_3_value": null,
+      "source_1_text": "The — Specific thing",
+      "source_2_text": "The book on the table is mine.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "A — Profession",
+      "col_2_value": "My brother is a doctor. (আমার ভাই একজন ডাক্তার।)",
+      "col_3_value": null,
+      "source_1_text": "A — Profession",
+      "source_2_text": "My brother is a doctor.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "An — Profession",
+      "col_2_value": "She is an engineer. (তিনি একজন প্রকৌশলী।)",
+      "col_3_value": null,
+      "source_1_text": "An — Profession",
+      "source_2_text": "She is an engineer.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The — Unique thing",
+      "col_2_value": "The moon looks beautiful. (চাঁদ দেখতে সুন্দর লাগে।)",
+      "col_3_value": null,
+      "source_1_text": "The — Unique thing",
+      "source_2_text": "The moon looks beautiful.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "A — First mention",
+      "col_2_value": "I saw a bird. (আমি একটি পাখি দেখেছিলাম।)",
+      "col_3_value": null,
+      "source_1_text": "A — First mention",
+      "source_2_text": "I saw a bird.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The — Second mention",
+      "col_2_value": "The bird was beautiful. (পাখিটি সুন্দর ছিল।)",
+      "col_3_value": null,
+      "source_1_text": "The — Second mention",
+      "source_2_text": "The bird was beautiful.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "An — Silent h",
+      "col_2_value": "He is an honest man. (তিনি একজন সৎ মানুষ।)",
+      "col_3_value": null,
+      "source_1_text": "An — Silent h",
+      "source_2_text": "He is an honest man.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "A — Consonant sound",
+      "col_2_value": "She studies at a university. (সে একটি বিশ্ববিদ্যালয়ে পড়াশোনা করে।)",
+      "col_3_value": null,
+      "source_1_text": "A — Consonant sound",
+      "source_2_text": "She studies at a university.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "An — Vowel sound",
+      "col_2_value": "He waited for an hour. (সে এক ঘণ্টা অপেক্ষা করেছিল।)",
+      "col_3_value": null,
+      "source_1_text": "An — Vowel sound",
+      "source_2_text": "He waited for an hour.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The — Rivers",
+      "col_2_value": "The Padma is a famous river. (পদ্মা একটি বিখ্যাত নদী।)",
+      "col_3_value": null,
+      "source_1_text": "The — Rivers",
+      "source_2_text": "The Padma is a famous river.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The — Superlative degree",
+      "col_2_value": "He is the best player. (সে সেরা খেলোয়াড়।)",
+      "col_3_value": null,
+      "source_1_text": "The — Superlative degree",
+      "source_2_text": "He is the best player.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "No article — General plural",
+      "col_2_value": "Books are useful. (বই উপকারী।)",
+      "col_3_value": null,
+      "source_1_text": "No article — General plural",
+      "source_2_text": "Books are useful.",
+      "source_3_text": null
+    }
+  ]
+}

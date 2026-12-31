@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 18,
+  "Content": [
+    {
+      "col_1_value": "Wait (অপেক্ষা করা)",
+      "col_2_value": "for",
+      "col_3_value": "I am waiting for you. (আমি তোমার জন্য অপেক্ষা করছি।)",
+      "source_1_text": "Wait",
+      "source_2_text": "for",
+      "source_3_text": "I am waiting for you."
+    },
+    {
+      "col_1_value": "Look (তাকানো)",
+      "col_2_value": "at",
+      "col_3_value": "Look at the picture. (ছবিটির দিকে তাকাও।)",
+      "source_1_text": "Look",
+      "source_2_text": "at",
+      "source_3_text": "Look at the picture."
+    },
+    {
+      "col_1_value": "Listen (শোনা)",
+      "col_2_value": "to",
+      "col_3_value": "Listen to me. (আমার কথা শোনো।)",
+      "source_1_text": "Listen",
+      "source_2_text": "to",
+      "source_3_text": "Listen to me."
+    },
+    {
+      "col_1_value": "Depend (নির্ভর করা)",
+      "col_2_value": "on",
+      "col_3_value": "It depends on you. (এটি তোমার ওপর নির্ভর করে।)",
+      "source_1_text": "Depend",
+      "source_2_text": "on",
+      "source_3_text": "It depends on you."
+    },
+    {
+      "col_1_value": "Believe (বিশ্বাস করা)",
+      "col_2_value": "in",
+      "col_3_value": "I believe in you. (আমি তোমার ওপর বিশ্বাস রাখি।)",
+      "source_1_text": "Believe",
+      "source_2_text": "in",
+      "source_3_text": "I believe in you."
+    },
+    {
+      "col_1_value": "Agree (একমত হওয়া)",
+      "col_2_value": "with",
+      "col_3_value": "I agree with you. (আমি তোমার সঙ্গে একমত।)",
+      "source_1_text": "Agree",
+      "source_2_text": "with",
+      "source_3_text": "I agree with you."
+    },
+    {
+      "col_1_value": "Apologize (ক্ষমা চাওয়া)",
+      "col_2_value": "for",
+      "col_3_value": "I apologize for my mistake. (আমি আমার ভুলের জন্য ক্ষমা চাই।)",
+      "source_1_text": "Apologize",
+      "source_2_text": "for",
+      "source_3_text": "I apologize for my mistake."
+    },
+    {
+      "col_1_value": "Afraid (ভীত)",
+      "col_2_value": "of",
+      "col_3_value": "She is afraid of dogs. (সে কুকুরকে ভয় পায়।)",
+      "source_1_text": "Afraid",
+      "source_2_text": "of",
+      "source_3_text": "She is afraid of dogs."
+    },
+    {
+      "col_1_value": "Good (দক্ষ)",
+      "col_2_value": "at",
+      "col_3_value": "He is good at English. (সে ইংরেজিতে দক্ষ।)",
+      "source_1_text": "Good",
+      "source_2_text": "at",
+      "source_3_text": "He is good at English."
+    },
+    {
+      "col_1_value": "Interested (আগ্রহী)",
+      "col_2_value": "in",
+      "col_3_value": "I am interested in music. (আমি সংগীতে আগ্রহী।)",
+      "source_1_text": "Interested",
+      "source_2_text": "in",
+      "source_3_text": "I am interested in music."
+    },
+    {
+      "col_1_value": "Proud (গর্বিত)",
+      "col_2_value": "of",
+      "col_3_value": "I am proud of you. (আমি তোমাকে নিয়ে গর্বিত।)",
+      "source_1_text": "Proud",
+      "source_2_text": "of",
+      "source_3_text": "I am proud of you."
+    },
+    {
+      "col_1_value": "Famous (বিখ্যাত)",
+      "col_2_value": "for",
+      "col_3_value": "Bangladesh is famous for its rivers. (বাংলাদেশ তার নদীগুলোর জন্য বিখ্যাত।)",
+      "source_1_text": "Famous",
+      "source_2_text": "for",
+      "source_3_text": "Bangladesh is famous for its rivers."
+    },
+    {
+      "col_1_value": "Married (বিবাহিত)",
+      "col_2_value": "to",
+      "col_3_value": "She is married to a doctor. (সে একজন ডাক্তারকে বিয়ে করেছে।)",
+      "source_1_text": "Married",
+      "source_2_text": "to",
+      "source_3_text": "She is married to a doctor."
+    },
+    {
+      "col_1_value": "Suffer (কষ্ট পাওয়া)",
+      "col_2_value": "from",
+      "col_3_value": "He suffers from fever. (সে জ্বরে ভুগছে।)",
+      "source_1_text": "Suffer",
+      "source_2_text": "from",
+      "source_3_text": "He suffers from fever."
+    },
+    {
+      "col_1_value": "Prevent (প্রতিরোধ করা)",
+      "col_2_value": "from",
+      "col_3_value": "This prevents me from sleeping. (এটি আমাকে ঘুমাতে বাধা দেয়।)",
+      "source_1_text": "Prevent",
+      "source_2_text": "from",
+      "source_3_text": "This prevents me from sleeping."
+    },
+    {
+      "col_1_value": "Consist (গঠিত হওয়া)",
+      "col_2_value": "of",
+      "col_3_value": "Water consists of hydrogen and oxygen. (পানি হাইড্রোজেন ও অক্সিজেন দিয়ে গঠিত।)",
+      "source_1_text": "Consist",
+      "source_2_text": "of",
+      "source_3_text": "Water consists of hydrogen and oxygen."
+    },
+    {
+      "col_1_value": "Apply (আবেদন করা)",
+      "col_2_value": "for",
+      "col_3_value": "I applied for the job. (আমি চাকরিটির জন্য আবেদন করেছি।)",
+      "source_1_text": "Apply",
+      "source_2_text": "for",
+      "source_3_text": "I applied for the job."
+    },
+    {
+      "col_1_value": "Participate (অংশগ্রহণ করা)",
+      "col_2_value": "in",
+      "col_3_value": "I participated in the competition. (আমি প্রতিযোগিতায় অংশগ্রহণ করেছি।)",
+      "source_1_text": "Participate",
+      "source_2_text": "in",
+      "source_3_text": "I participated in the competition."
+    },
+    {
+      "col_1_value": "Thank (ধন্যবাদ দেওয়া)",
+      "col_2_value": "for",
+      "col_3_value": "Thank you for your help. (তোমার সাহায্যের জন্য ধন্যবাদ।)",
+      "source_1_text": "Thank",
+      "source_2_text": "for",
+      "source_3_text": "Thank you for your help."
+    },
+    {
+      "col_1_value": "Prefer (বেশি পছন্দ করা)",
+      "col_2_value": "to",
+      "col_3_value": "I prefer tea to coffee. (আমি কফির চেয়ে চা বেশি পছন্দ করি।)",
+      "source_1_text": "Prefer",
+      "source_2_text": "to",
+      "source_3_text": "I prefer tea to coffee."
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 4,
+  "Content": [
+    {
+      "col_1_value": "Agree (একমত হওয়া)",
+      "col_2_value": "Disagree (একমত না হওয়া)",
+      "col_3_value": "Agreement (সম্মতি)",
+      "source_1_text": "Agree",
+      "source_2_text": "Disagree",
+      "source_3_text": "Agreement"
+    },
+    {
+      "col_1_value": "Happy (খুশি)",
+      "col_2_value": "Unhappy (অখুশি)",
+      "col_3_value": "Happiness (সুখ)",
+      "source_1_text": "Happy",
+      "source_2_text": "Unhappy",
+      "source_3_text": "Happiness"
+    },
+    {
+      "col_1_value": "Kind (দয়ালু)",
+      "col_2_value": "Unkind (নির্দয়)",
+      "col_3_value": "Kindness (দয়া)",
+      "source_1_text": "Kind",
+      "source_2_text": "Unkind",
+      "source_3_text": "Kindness"
+    },
+    {
+      "col_1_value": "Possible (সম্ভব)",
+      "col_2_value": "Impossible (অসম্ভব)",
+      "col_3_value": "Possibility (সম্ভাবনা)",
+      "source_1_text": "Possible",
+      "source_2_text": "Impossible",
+      "source_3_text": "Possibility"
+    },
+    {
+      "col_1_value": "Honest (সৎ)",
+      "col_2_value": "Dishonest (অসৎ)",
+      "col_3_value": "Honesty (সততা)",
+      "source_1_text": "Honest",
+      "source_2_text": "Dishonest",
+      "source_3_text": "Honesty"
+    },
+    {
+      "col_1_value": "Care (যত্ন)",
+      "col_2_value": "Careless (অসতর্ক)",
+      "col_3_value": "Careful (সতর্ক)",
+      "source_1_text": "Care",
+      "source_2_text": "Careless",
+      "source_3_text": "Careful"
+    },
+    {
+      "col_1_value": "Use (ব্যবহার করা)",
+      "col_2_value": "Useful (উপকারী)",
+      "col_3_value": "Useless (অকেজো)",
+      "source_1_text": "Use",
+      "source_2_text": "Useful",
+      "source_3_text": "Useless"
+    },
+    {
+      "col_1_value": "Help (সাহায্য করা)",
+      "col_2_value": "Helpful (সহায়ক)",
+      "col_3_value": "Helpless (অসহায়)",
+      "source_1_text": "Help",
+      "source_2_text": "Helpful",
+      "source_3_text": "Helpless"
+    },
+    {
+      "col_1_value": "Beauty (সৌন্দর্য)",
+      "col_2_value": "Beautiful (সুন্দর)",
+      "col_3_value": "Beautifully (সুন্দরভাবে)",
+      "source_1_text": "Beauty",
+      "source_2_text": "Beautiful",
+      "source_3_text": "Beautifully"
+    },
+    {
+      "col_1_value": "Teach (শেখানো)",
+      "col_2_value": "Teacher (শিক্ষক)",
+      "col_3_value": "Teaching (শিক্ষাদান)",
+      "source_1_text": "Teach",
+      "source_2_text": "Teacher",
+      "source_3_text": "Teaching"
+    },
+    {
+      "col_1_value": "Act (কাজ করা)",
+      "col_2_value": "Action (কর্ম)",
+      "col_3_value": "Active (সক্রিয়)",
+      "source_1_text": "Act",
+      "source_2_text": "Action",
+      "source_3_text": "Active"
+    },
+    {
+      "col_1_value": "Develop (উন্নত করা)",
+      "col_2_value": "Development (উন্নয়ন)",
+      "col_3_value": "Developer (উন্নয়নকারী)",
+      "source_1_text": "Develop",
+      "source_2_text": "Development",
+      "source_3_text": "Developer"
+    },
+    {
+      "col_1_value": "Create (সৃষ্টি করা)",
+      "col_2_value": "Creative (সৃজনশীল)",
+      "col_3_value": "Creativity (সৃজনশীলতা)",
+      "source_1_text": "Create",
+      "source_2_text": "Creative",
+      "source_3_text": "Creativity"
+    },
+    {
+      "col_1_value": "Educate (শিক্ষিত করা)",
+      "col_2_value": "Education (শিক্ষা)",
+      "col_3_value": "Educational (শিক্ষামূলক)",
+      "source_1_text": "Educate",
+      "source_2_text": "Education",
+      "source_3_text": "Educational"
+    },
+    {
+      "col_1_value": "Friend (বন্ধু)",
+      "col_2_value": "Friendly (বন্ধুসুলভ)",
+      "col_3_value": "Friendship (বন্ধুত্ব)",
+      "source_1_text": "Friend",
+      "source_2_text": "Friendly",
+      "source_3_text": "Friendship"
+    },
+    {
+      "col_1_value": "Move (নড়া)",
+      "col_2_value": "Movement (চলাচল)",
+      "col_3_value": "Movable (নড়ানো যায় এমন)",
+      "source_1_text": "Move",
+      "source_2_text": "Movement",
+      "source_3_text": "Movable"
+    },
+    {
+      "col_1_value": "Success (সাফল্য)",
+      "col_2_value": "Successful (সফল)",
+      "col_3_value": "Successfully (সফলভাবে)",
+      "source_1_text": "Success",
+      "source_2_text": "Successful",
+      "source_3_text": "Successfully"
+    },
+    {
+      "col_1_value": "Comfort (আরাম)",
+      "col_2_value": "Comfortable (আরামদায়ক)",
+      "col_3_value": "Uncomfortable (অস্বস্তিকর)",
+      "source_1_text": "Comfort",
+      "source_2_text": "Comfortable",
+      "source_3_text": "Uncomfortable"
+    },
+    {
+      "col_1_value": "Understand (বোঝা)",
+      "col_2_value": "Understanding (বোঝাপড়া)",
+      "col_3_value": "Misunderstand (ভুল বোঝা)",
+      "source_1_text": "Understand",
+      "source_2_text": "Understanding",
+      "source_3_text": "Misunderstand"
+    },
+    {
+      "col_1_value": "Employ (নিয়োগ করা)",
+      "col_2_value": "Employee (কর্মচারী)",
+      "col_3_value": "Employment (চাকরি)",
+      "source_1_text": "Employ",
+      "source_2_text": "Employee",
+      "source_3_text": "Employment"
+    }
+  ]
+}

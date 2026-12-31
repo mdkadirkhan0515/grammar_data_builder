@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 2,
+  "Content": [
+    {
+      "col_1_value": "Slow (ধীর)",
+      "col_2_value": "Slower (আরও ধীর)",
+      "col_3_value": "Slowest (সবচেয়ে ধীর)",
+      "source_1_text": "Slow",
+      "source_2_text": "Slower",
+      "source_3_text": "Slowest"
+    },
+    {
+      "col_1_value": "Fast (দ্রুত)",
+      "col_2_value": "Faster (আরও দ্রুত)",
+      "col_3_value": "Fastest (সবচেয়ে দ্রুত)",
+      "source_1_text": "Fast",
+      "source_2_text": "Faster",
+      "source_3_text": "Fastest"
+    },
+    {
+      "col_1_value": "Tall (লম্বা)",
+      "col_2_value": "Taller (আরও লম্বা)",
+      "col_3_value": "Tallest (সবচেয়ে লম্বা)",
+      "source_1_text": "Tall",
+      "source_2_text": "Taller",
+      "source_3_text": "Tallest"
+    },
+    {
+      "col_1_value": "Short (খাটো)",
+      "col_2_value": "Shorter (আরও খাটো)",
+      "col_3_value": "Shortest (সবচেয়ে খাটো)",
+      "source_1_text": "Short",
+      "source_2_text": "Shorter",
+      "source_3_text": "Shortest"
+    },
+    {
+      "col_1_value": "Big (বড়)",
+      "col_2_value": "Bigger (আরও বড়)",
+      "col_3_value": "Biggest (সবচেয়ে বড়)",
+      "source_1_text": "Big",
+      "source_2_text": "Bigger",
+      "source_3_text": "Biggest"
+    },
+    {
+      "col_1_value": "Small (ছোট)",
+      "col_2_value": "Smaller (আরও ছোট)",
+      "col_3_value": "Smallest (সবচেয়ে ছোট)",
+      "source_1_text": "Small",
+      "source_2_text": "Smaller",
+      "source_3_text": "Smallest"
+    },
+    {
+      "col_1_value": "Long (দীর্ঘ)",
+      "col_2_value": "Longer (আরও দীর্ঘ)",
+      "col_3_value": "Longest (সবচেয়ে দীর্ঘ)",
+      "source_1_text": "Long",
+      "source_2_text": "Longer",
+      "source_3_text": "Longest"
+    },
+    {
+      "col_1_value": "Strong (শক্তিশালী)",
+      "col_2_value": "Stronger (আরও শক্তিশালী)",
+      "col_3_value": "Strongest (সবচেয়ে শক্তিশালী)",
+      "source_1_text": "Strong",
+      "source_2_text": "Stronger",
+      "source_3_text": "Strongest"
+    },
+    {
+      "col_1_value": "Weak (দুর্বল)",
+      "col_2_value": "Weaker (আরও দুর্বল)",
+      "col_3_value": "Weakest (সবচেয়ে দুর্বল)",
+      "source_1_text": "Weak",
+      "source_2_text": "Weaker",
+      "source_3_text": "Weakest"
+    },
+    {
+      "col_1_value": "Young (তরুণ)",
+      "col_2_value": "Younger (আরও তরুণ)",
+      "col_3_value": "Youngest (সবচেয়ে তরুণ)",
+      "source_1_text": "Young",
+      "source_2_text": "Younger",
+      "source_3_text": "Youngest"
+    },
+    {
+      "col_1_value": "Old (বৃদ্ধ)",
+      "col_2_value": "Older (আরও বৃদ্ধ)",
+      "col_3_value": "Oldest (সবচেয়ে বৃদ্ধ)",
+      "source_1_text": "Old",
+      "source_2_text": "Older",
+      "source_3_text": "Oldest"
+    },
+    {
+      "col_1_value": "Rich (ধনী)",
+      "col_2_value": "Richer (আরও ধনী)",
+      "col_3_value": "Richest (সবচেয়ে ধনী)",
+      "source_1_text": "Rich",
+      "source_2_text": "Richer",
+      "source_3_text": "Richest"
+    },
+    {
+      "col_1_value": "Poor (গরিব)",
+      "col_2_value": "Poorer (আরও গরিব)",
+      "col_3_value": "Poorest (সবচেয়ে গরিব)",
+      "source_1_text": "Poor",
+      "source_2_text": "Poorer",
+      "source_3_text": "Poorest"
+    },
+    {
+      "col_1_value": "Easy (সহজ)",
+      "col_2_value": "Easier (আরও সহজ)",
+      "col_3_value": "Easiest (সবচেয়ে সহজ)",
+      "source_1_text": "Easy",
+      "source_2_text": "Easier",
+      "source_3_text": "Easiest"
+    },
+    {
+      "col_1_value": "Happy (খুশি)",
+      "col_2_value": "Happier (আরও খুশি)",
+      "col_3_value": "Happiest (সবচেয়ে খুশি)",
+      "source_1_text": "Happy",
+      "source_2_text": "Happier",
+      "source_3_text": "Happiest"
+    },
+    {
+      "col_1_value": "Beautiful (সুন্দর)",
+      "col_2_value": "More Beautiful (আরও সুন্দর)",
+      "col_3_value": "Most Beautiful (সবচেয়ে সুন্দর)",
+      "source_1_text": "Beautiful",
+      "source_2_text": "More Beautiful",
+      "source_3_text": "Most Beautiful"
+    },
+    {
+      "col_1_value": "Important (গুরুত্বপূর্ণ)",
+      "col_2_value": "More Important (আরও গুরুত্বপূর্ণ)",
+      "col_3_value": "Most Important (সবচেয়ে গুরুত্বপূর্ণ)",
+      "source_1_text": "Important",
+      "source_2_text": "More Important",
+      "source_3_text": "Most Important"
+    },
+    {
+      "col_1_value": "Good (ভালো)",
+      "col_2_value": "Better (আরও ভালো)",
+      "col_3_value": "Best (সবচেয়ে ভালো)",
+      "source_1_text": "Good",
+      "source_2_text": "Better",
+      "source_3_text": "Best"
+    },
+    {
+      "col_1_value": "Bad (খারাপ)",
+      "col_2_value": "Worse (আরও খারাপ)",
+      "col_3_value": "Worst (সবচেয়ে খারাপ)",
+      "source_1_text": "Bad",
+      "source_2_text": "Worse",
+      "source_3_text": "Worst"
+    },
+    {
+      "col_1_value": "Far (দূর)",
+      "col_2_value": "Farther (আরও দূর)",
+      "col_3_value": "Farthest (সবচেয়ে দূর)",
+      "source_1_text": "Far",
+      "source_2_text": "Farther",
+      "source_3_text": "Farthest"
+    }
+  ]
+}

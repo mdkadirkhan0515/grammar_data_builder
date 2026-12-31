@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 20,
+  "Content": [
+    {
+      "col_1_value": "Rina said, \"I like tea.\"",
+      "col_2_value": "Rina said that she liked tea.",
+      "col_3_value": null,
+      "source_1_text": "Rina said, \"I like tea.\"",
+      "source_2_text": "Rina said that she liked tea.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said, \"I am happy.\"",
+      "col_2_value": "He said that he was happy.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I am happy.\"",
+      "source_2_text": "He said that he was happy.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She said, \"I am reading a book.\"",
+      "col_2_value": "She said that she was reading a book.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"I am reading a book.\"",
+      "source_2_text": "She said that she was reading a book.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "They said, \"We have finished our work.\"",
+      "col_2_value": "They said that they had finished their work.",
+      "col_3_value": null,
+      "source_1_text": "They said, \"We have finished our work.\"",
+      "source_2_text": "They said that they had finished their work.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said, \"I went to school.\"",
+      "col_2_value": "He said that he had gone to school.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I went to school.\"",
+      "source_2_text": "He said that he had gone to school.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Mina said, \"I will help you.\"",
+      "col_2_value": "Mina said that she would help me.",
+      "col_3_value": null,
+      "source_1_text": "Mina said, \"I will help you.\"",
+      "source_2_text": "Mina said that she would help me.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said, \"I can swim.\"",
+      "col_2_value": "He said that he could swim.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I can swim.\"",
+      "source_2_text": "He said that he could swim.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She said, \"I may come tomorrow.\"",
+      "col_2_value": "She said that she might come the next day.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"I may come tomorrow.\"",
+      "source_2_text": "She said that she might come the next day.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said, \"I must leave now.\"",
+      "col_2_value": "He said that he had to leave then.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"I must leave now.\"",
+      "source_2_text": "He said that he had to leave then.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Rita said, \"I have a new dress.\"",
+      "col_2_value": "Rita said that she had a new dress.",
+      "col_3_value": null,
+      "source_1_text": "Rita said, \"I have a new dress.\"",
+      "source_2_text": "Rita said that she had a new dress.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said to me, \"Are you busy?\"",
+      "col_2_value": "He asked me if I was busy.",
+      "col_3_value": null,
+      "source_1_text": "He said to me, \"Are you busy?\"",
+      "source_2_text": "He asked me if I was busy.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She said to him, \"Do you know me?\"",
+      "col_2_value": "She asked him if he knew her.",
+      "col_3_value": null,
+      "source_1_text": "She said to him, \"Do you know me?\"",
+      "source_2_text": "She asked him if he knew her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said to her, \"Where do you live?\"",
+      "col_2_value": "He asked her where she lived.",
+      "col_3_value": null,
+      "source_1_text": "He said to her, \"Where do you live?\"",
+      "source_2_text": "He asked her where she lived.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Mother said to me, \"Please help me.\"",
+      "col_2_value": "Mother requested me to help her.",
+      "col_3_value": null,
+      "source_1_text": "Mother said to me, \"Please help me.\"",
+      "source_2_text": "Mother requested me to help her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The teacher said to the students, \"Work hard.\"",
+      "col_2_value": "The teacher advised the students to work hard.",
+      "col_3_value": null,
+      "source_1_text": "The teacher said to the students, \"Work hard.\"",
+      "source_2_text": "The teacher advised the students to work hard.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Father said to me, \"Do not waste time.\"",
+      "col_2_value": "Father advised me not to waste time.",
+      "col_3_value": null,
+      "source_1_text": "Father said to me, \"Do not waste time.\"",
+      "source_2_text": "Father advised me not to waste time.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said, \"What a beautiful flower!\"",
+      "col_2_value": "He exclaimed with wonder that it was a very beautiful flower.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"What a beautiful flower!\"",
+      "source_2_text": "He exclaimed with wonder that it was a very beautiful flower.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She said, \"Hurrah! We have won the match.\"",
+      "col_2_value": "She exclaimed with joy that they had won the match.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"Hurrah! We have won the match.\"",
+      "source_2_text": "She exclaimed with joy that they had won the match.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He said, \"Alas! I have lost my bag.\"",
+      "col_2_value": "He exclaimed with sorrow that he had lost his bag.",
+      "col_3_value": null,
+      "source_1_text": "He said, \"Alas! I have lost my bag.\"",
+      "source_2_text": "He exclaimed with sorrow that he had lost his bag.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She said, \"May God bless you.\"",
+      "col_2_value": "She prayed that God might bless me.",
+      "col_3_value": null,
+      "source_1_text": "She said, \"May God bless you.\"",
+      "source_2_text": "She prayed that God might bless me.",
+      "source_3_text": null
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 15,
+  "Content": [
+    {
+      "col_1_value": "King (রাজা)",
+      "col_2_value": "Queen (রানি)",
+      "col_3_value": null,
+      "source_1_text": "King",
+      "source_2_text": "Queen",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Man (পুরুষ)",
+      "col_2_value": "Woman (নারী)",
+      "col_3_value": null,
+      "source_1_text": "Man",
+      "source_2_text": "Woman",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Boy (ছেলে)",
+      "col_2_value": "Girl (মেয়ে)",
+      "col_3_value": null,
+      "source_1_text": "Boy",
+      "source_2_text": "Girl",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Father (বাবা)",
+      "col_2_value": "Mother (মা)",
+      "col_3_value": null,
+      "source_1_text": "Father",
+      "source_2_text": "Mother",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Brother (ভাই)",
+      "col_2_value": "Sister (বোন)",
+      "col_3_value": null,
+      "source_1_text": "Brother",
+      "source_2_text": "Sister",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Son (ছেলে সন্তান)",
+      "col_2_value": "Daughter (মেয়ে সন্তান)",
+      "col_3_value": null,
+      "source_1_text": "Son",
+      "source_2_text": "Daughter",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Husband (স্বামী)",
+      "col_2_value": "Wife (স্ত্রী)",
+      "col_3_value": null,
+      "source_1_text": "Husband",
+      "source_2_text": "Wife",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Uncle (চাচা/মামা)",
+      "col_2_value": "Aunt (চাচি/মামি)",
+      "col_3_value": null,
+      "source_1_text": "Uncle",
+      "source_2_text": "Aunt",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Nephew (ভাইপো/ভাগ্নে)",
+      "col_2_value": "Niece (ভাইঝি/ভাগ্নি)",
+      "col_3_value": null,
+      "source_1_text": "Nephew",
+      "source_2_text": "Niece",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Grandfather (দাদা/নানা)",
+      "col_2_value": "Grandmother (দাদি/নানি)",
+      "col_3_value": null,
+      "source_1_text": "Grandfather",
+      "source_2_text": "Grandmother",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Father-in-law (শ্বশুর)",
+      "col_2_value": "Mother-in-law (শাশুড়ি)",
+      "col_3_value": null,
+      "source_1_text": "Father-in-law",
+      "source_2_text": "Mother-in-law",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Bridegroom (বর)",
+      "col_2_value": "Bride (কনে)",
+      "col_3_value": null,
+      "source_1_text": "Bridegroom",
+      "source_2_text": "Bride",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Actor (অভিনেতা)",
+      "col_2_value": "Actress (অভিনেত্রী)",
+      "col_3_value": null,
+      "source_1_text": "Actor",
+      "source_2_text": "Actress",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Waiter (পরিবেশক)",
+      "col_2_value": "Waitress (নারী পরিবেশক)",
+      "col_3_value": null,
+      "source_1_text": "Waiter",
+      "source_2_text": "Waitress",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Host (পুরুষ আয়োজক)",
+      "col_2_value": "Hostess (নারী আয়োজক)",
+      "col_3_value": null,
+      "source_1_text": "Host",
+      "source_2_text": "Hostess",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Lion (সিংহ)",
+      "col_2_value": "Lioness (সিংহী)",
+      "col_3_value": null,
+      "source_1_text": "Lion",
+      "source_2_text": "Lioness",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Tiger (বাঘ)",
+      "col_2_value": "Tigress (বাঘিনী)",
+      "col_3_value": null,
+      "source_1_text": "Tiger",
+      "source_2_text": "Tigress",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Peacock (ময়ূর)",
+      "col_2_value": "Peahen (ময়ূরী)",
+      "col_3_value": null,
+      "source_1_text": "Peacock",
+      "source_2_text": "Peahen",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Bull (ষাঁড়)",
+      "col_2_value": "Cow (গাভি)",
+      "col_3_value": null,
+      "source_1_text": "Bull",
+      "source_2_text": "Cow",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Horse (পুরুষ ঘোড়া)",
+      "col_2_value": "Mare (মাদি ঘোড়া)",
+      "col_3_value": null,
+      "source_1_text": "Horse",
+      "source_2_text": "Mare",
+      "source_3_text": null
+    }
+  ]
+}

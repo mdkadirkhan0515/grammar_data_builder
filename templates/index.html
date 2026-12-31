@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="theme-color"
+        content="#0f172a"
+    >
+
+    <title>Grammar Data Builder</title>
+
+    <link
+        rel="stylesheet"
+        href="{{ url_for('static', filename='style.css') }}"
+    >
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+
+            <div class="header-content">
+                <div>
+                    <h1>Grammar Data Builder</h1>
+                    <p>
+                        LearningEnData Manifest Sync System
+                    </p>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- Main -->
+        <main class="main-content">
+
+            <!-- Status -->
+            <section class="status-section">
+
+                <div
+                    id="statusMessage"
+                    class="status-message"
+                    role="status"
+                    aria-live="polite"
+                >
+                    Ready
+                </div>
+
+            </section>
+
+
+            <!-- Bucket Navigation -->
+            <section class="panel">
+
+                <div class="section-heading">
+                    <h2>Learning Bucket</h2>
+                </div>
+
+                <nav
+                    id="bucketNavigation"
+                    class="bucket-navigation"
+                    aria-label="Learning buckets"
+                >
+                </nav>
+
+                <!-- Daily Levels -->
+                <div
+                    id="dailyLevels"
+                    class="daily-levels"
+                >
+                </div>
+
+            </section>
+
+
+            <!-- Grammar Options -->
+            <section class="panel">
+
+                <div class="section-heading">
+                    <h2>Grammar Options</h2>
+                </div>
+
+                <div
+                    id="lessonList"
+                    class="lesson-list"
+                >
+                </div>
+
+            </section>
+
+
+            <!-- JSON Upload -->
+            <section class="panel">
+
+                <div class="section-heading">
+                    <h2>JSON File Upload</h2>
+                    <p>
+                        Select one JSON file at a time.
+                    </p>
+                </div>
+
+                <div class="upload-area">
+
+                    <label for="jsonFile">
+                        Select JSON File
+                    </label>
+
+                    <input
+                        type="file"
+                        id="jsonFile"
+                        accept=".json,application/json"
+                    >
+
+                    <div class="upload-actions">
+
+                        <button
+                            type="button"
+                            id="previewButton"
+                            class="btn btn-secondary"
+                        >
+                            Preview JSON
+                        </button>
+
+                        <button
+                            type="button"
+                            id="submitButton"
+                            class="btn btn-primary"
+                            disabled
+                        >
+                            Submit to Staging
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Preview -->
+                <div
+                    id="previewArea"
+                    class="preview-area"
+                >
+                </div>
+
+            </section>
+
+
+            <!-- Staging -->
+            <section class="panel">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h2>Staging Data</h2>
+                        <p>
+                            Uploaded data waiting for Mixed Batch generation.
+                        </p>
+                    </div>
+
+                    <button
+                        type="button"
+                        id="refreshStagingButton"
+                        class="btn btn-secondary"
+                    >
+                        Refresh
+                    </button>
+
+                </div>
+
+                <div
+                    id="stagingSummary"
+                    class="staging-summary"
+                >
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table
+                        id="stagingTable"
+                        class="data-table"
+                    >
+                        <thead>
+                            <tr>
+                                <th>SL</th>
+                                <th>Grammar Option</th>
+                                <th>Column 1</th>
+                                <th>Column 2</th>
+                                <th>Column 3</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- Mixed Batch Generation -->
+            <section class="panel">
+
+                <div class="section-heading">
+                    <h2>Mixed Batch Generation</h2>
+                    <p>
+                        Generate content files using staged grammar data.
+                    </p>
+                </div>
+
+                <div class="generation-info">
+
+                    <p>
+                        Maximum rows per output file:
+                        <strong>100</strong>
+                    </p>
+
+                    <p>
+                        Only Mixed Batch generation is supported.
+                    </p>
+
+                </div>
+
+                <button
+                    type="button"
+                    id="generateButton"
+                    class="btn btn-success"
+                    disabled
+                >
+                    Generate Mixed Batch
+                </button>
+
+                <div
+                    id="generatedFiles"
+                    class="generated-files"
+                >
+                </div>
+
+            </section>
+
+
+            <!-- Content Table -->
+            <section class="panel">
+
+                <div class="section-heading">
+                    <h2>Content Table</h2>
+                    <p>
+                        Selected grammar option data.
+                    </p>
+                </div>
+
+                <div class="table-wrapper">
+
+                    <table
+                        id="contentTable"
+                        class="data-table"
+                    >
+                        <thead>
+                            <tr>
+                                <th>SL</th>
+                                <th>Column 1</th>
+                                <th>Column 2</th>
+                                <th>Column 3</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- Footer -->
+        <footer class="app-footer">
+
+            <p>
+                Grammar Data Builder
+            </p>
+
+            <p>
+                Manifest Version 3
+            </p>
+
+        </footer>
+
+    </div>
+
+
+    <!-- Application JavaScript -->
+    <script
+        src="{{ url_for('static', filename='app.js') }}"
+        defer
+    ></script>
+
+</body>
+</html>

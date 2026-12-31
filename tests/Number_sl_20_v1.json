@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 10,
+  "Content": [
+    {
+      "col_1_value": "Bus (বাস)",
+      "col_2_value": "Buses (বাসগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Bus",
+      "source_2_text": "Buses",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Book (বই)",
+      "col_2_value": "Books (বইগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Book",
+      "source_2_text": "Books",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Box (বাক্স)",
+      "col_2_value": "Boxes (বাক্সগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Box",
+      "source_2_text": "Boxes",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Baby (শিশু)",
+      "col_2_value": "Babies (শিশুরা)",
+      "col_3_value": null,
+      "source_1_text": "Baby",
+      "source_2_text": "Babies",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Boy (ছেলে)",
+      "col_2_value": "Boys (ছেলেরা)",
+      "col_3_value": null,
+      "source_1_text": "Boy",
+      "source_2_text": "Boys",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Girl (মেয়ে)",
+      "col_2_value": "Girls (মেয়েরা)",
+      "col_3_value": null,
+      "source_1_text": "Girl",
+      "source_2_text": "Girls",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "City (শহর)",
+      "col_2_value": "Cities (শহরগুলো)",
+      "col_3_value": null,
+      "source_1_text": "City",
+      "source_2_text": "Cities",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Leaf (পাতা)",
+      "col_2_value": "Leaves (পাতাগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Leaf",
+      "source_2_text": "Leaves",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Knife (ছুরি)",
+      "col_2_value": "Knives (ছুরিগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Knife",
+      "source_2_text": "Knives",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Wife (স্ত্রী)",
+      "col_2_value": "Wives (স্ত্রীরা)",
+      "col_3_value": null,
+      "source_1_text": "Wife",
+      "source_2_text": "Wives",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Child (শিশু)",
+      "col_2_value": "Children (শিশুরা)",
+      "col_3_value": null,
+      "source_1_text": "Child",
+      "source_2_text": "Children",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Man (পুরুষ)",
+      "col_2_value": "Men (পুরুষেরা)",
+      "col_3_value": null,
+      "source_1_text": "Man",
+      "source_2_text": "Men",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Woman (নারী)",
+      "col_2_value": "Women (নারীরা)",
+      "col_3_value": null,
+      "source_1_text": "Woman",
+      "source_2_text": "Women",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Tooth (দাঁত)",
+      "col_2_value": "Teeth (দাঁতগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Tooth",
+      "source_2_text": "Teeth",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Foot (পা)",
+      "col_2_value": "Feet (পাগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Foot",
+      "source_2_text": "Feet",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Mouse (ইঁদুর)",
+      "col_2_value": "Mice (ইঁদুরগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Mouse",
+      "source_2_text": "Mice",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Ox (ষাঁড়)",
+      "col_2_value": "Oxen (ষাঁড়গুলো)",
+      "col_3_value": null,
+      "source_1_text": "Ox",
+      "source_2_text": "Oxen",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Sheep (ভেড়া)",
+      "col_2_value": "Sheep (ভেড়াগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Sheep",
+      "source_2_text": "Sheep",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Deer (হরিণ)",
+      "col_2_value": "Deer (হরিণগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Deer",
+      "source_2_text": "Deer",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Fish (মাছ)",
+      "col_2_value": "Fish (মাছগুলো)",
+      "col_3_value": null,
+      "source_1_text": "Fish",
+      "source_2_text": "Fish",
+      "source_3_text": null
+    }
+  ]
+} 

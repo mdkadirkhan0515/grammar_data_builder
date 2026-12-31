@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 16,
+  "Content": [
+    {
+      "col_1_value": "This (এই)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "This book is mine. (এই বইটি আমার।)",
+      "source_1_text": "This",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "This book is mine."
+    },
+    {
+      "col_1_value": "That (ওই)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "That house is beautiful. (ওই বাড়িটি সুন্দর।)",
+      "source_1_text": "That",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "That house is beautiful."
+    },
+    {
+      "col_1_value": "These (এইগুলো)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "These flowers are fresh. (এই ফুলগুলো তাজা।)",
+      "source_1_text": "These",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "These flowers are fresh."
+    },
+    {
+      "col_1_value": "Those (ওইগুলো)",
+      "col_2_value": "Demonstrative Adjective (নির্দেশক বিশেষণ)",
+      "col_3_value": "Those boys are playing. (ওই ছেলেরা খেলছে।)",
+      "source_1_text": "Those",
+      "source_2_text": "Demonstrative Adjective",
+      "source_3_text": "Those boys are playing."
+    },
+    {
+      "col_1_value": "My (আমার)",
+      "col_2_value": "Possessive Adjective (সম্বন্ধবাচক বিশেষণ)",
+      "col_3_value": "My father is a teacher. (আমার বাবা একজন শিক্ষক।)",
+      "source_1_text": "My",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "My father is a teacher."
+    },
+    {
+      "col_1_value": "Your (তোমার)",
+      "col_2_value": "Possessive Adjective (সম্বন্ধবাচক বিশেষণ)",
+      "col_3_value": "Your bag is nice. (তোমার ব্যাগটি সুন্দর।)",
+      "source_1_text": "Your",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "Your bag is nice."
+    },
+    {
+      "col_1_value": "His (তার - পুরুষ)",
+      "col_2_value": "Possessive Adjective (সম্বন্ধবাচক বিশেষণ)",
+      "col_3_value": "His car is new. (তার গাড়িটি নতুন।)",
+      "source_1_text": "His",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "His car is new."
+    },
+    {
+      "col_1_value": "Her (তার - নারী)",
+      "col_2_value": "Possessive Adjective (সম্বন্ধবাচক বিশেষণ)",
+      "col_3_value": "Her dress is red. (তার পোশাকটি লাল।)",
+      "source_1_text": "Her",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "Her dress is red."
+    },
+    {
+      "col_1_value": "Our (আমাদের)",
+      "col_2_value": "Possessive Adjective (সম্বন্ধবাচক বিশেষণ)",
+      "col_3_value": "Our school is big. (আমাদের স্কুলটি বড়।)",
+      "source_1_text": "Our",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "Our school is big."
+    },
+    {
+      "col_1_value": "Their (তাদের)",
+      "col_2_value": "Possessive Adjective (সম্বন্ধবাচক বিশেষণ)",
+      "col_3_value": "Their house is clean. (তাদের বাড়িটি পরিষ্কার।)",
+      "source_1_text": "Their",
+      "source_2_text": "Possessive Adjective",
+      "source_3_text": "Their house is clean."
+    },
+    {
+      "col_1_value": "Which (কোন)",
+      "col_2_value": "Interrogative Adjective (প্রশ্নবোধক বিশেষণ)",
+      "col_3_value": "Which book do you want? (তুমি কোন বইটি চাও?)",
+      "source_1_text": "Which",
+      "source_2_text": "Interrogative Adjective",
+      "source_3_text": "Which book do you want?"
+    },
+    {
+      "col_1_value": "What (কী / কোন)",
+      "col_2_value": "Interrogative Adjective (প্রশ্নবোধক বিশেষণ)",
+      "col_3_value": "What color do you like? (তুমি কোন রং পছন্দ করো?)",
+      "source_1_text": "What",
+      "source_2_text": "Interrogative Adjective",
+      "source_3_text": "What color do you like?"
+    },
+    {
+      "col_1_value": "Whose (কার)",
+      "col_2_value": "Interrogative Adjective (প্রশ্নবোধক বিশেষণ)",
+      "col_3_value": "Whose pen is this? (এটি কার কলম?)",
+      "source_1_text": "Whose",
+      "source_2_text": "Interrogative Adjective",
+      "source_3_text": "Whose pen is this?"
+    },
+    {
+      "col_1_value": "Some (কিছু)",
+      "col_2_value": "Quantitative Adjective (পরিমাণবাচক বিশেষণ)",
+      "col_3_value": "I need some water. (আমার কিছু পানি দরকার।)",
+      "source_1_text": "Some",
+      "source_2_text": "Quantitative Adjective",
+      "source_3_text": "I need some water."
+    },
+    {
+      "col_1_value": "Much (অনেক)",
+      "col_2_value": "Quantitative Adjective (পরিমাণবাচক বিশেষণ)",
+      "col_3_value": "There is much water in the pond. (পুকুরে অনেক পানি আছে।)",
+      "source_1_text": "Much",
+      "source_2_text": "Quantitative Adjective",
+      "source_3_text": "There is much water in the pond."
+    },
+    {
+      "col_1_value": "Little (অল্প)",
+      "col_2_value": "Quantitative Adjective (পরিমাণবাচক বিশেষণ)",
+      "col_3_value": "There is little milk in the glass. (গ্লাসে অল্প দুধ আছে।)",
+      "source_1_text": "Little",
+      "source_2_text": "Quantitative Adjective",
+      "source_3_text": "There is little milk in the glass."
+    },
+    {
+      "col_1_value": "Many (অনেক)",
+      "col_2_value": "Numeral Adjective (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "Many students are present. (অনেক শিক্ষার্থী উপস্থিত।)",
+      "source_1_text": "Many",
+      "source_2_text": "Numeral Adjective",
+      "source_3_text": "Many students are present."
+    },
+    {
+      "col_1_value": "Five (পাঁচ)",
+      "col_2_value": "Numeral Adjective (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "I have five books. (আমার পাঁচটি বই আছে।)",
+      "source_1_text": "Five",
+      "source_2_text": "Numeral Adjective",
+      "source_3_text": "I have five books."
+    },
+    {
+      "col_1_value": "First (প্রথম)",
+      "col_2_value": "Numeral Adjective (সংখ্যাবাচক বিশেষণ)",
+      "col_3_value": "He won the first prize. (সে প্রথম পুরস্কার জিতেছে।)",
+      "source_1_text": "First",
+      "source_2_text": "Numeral Adjective",
+      "source_3_text": "He won the first prize."
+    },
+    {
+      "col_1_value": "Beautiful (সুন্দর)",
+      "col_2_value": "Descriptive Adjective (গুণবাচক বিশেষণ)",
+      "col_3_value": "She has a beautiful garden. (তার একটি সুন্দর বাগান আছে।)",
+      "source_1_text": "Beautiful",
+      "source_2_text": "Descriptive Adjective",
+      "source_3_text": "She has a beautiful garden."
+    }
+  ]
+}

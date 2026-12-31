@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 12,
+  "Content": [
+    {
+      "col_1_value": "Could — Past ability (অতীতের সক্ষমতা)",
+      "col_2_value": "She could read at five. (সে পাঁচ বছর বয়সে পড়তে পারত।)",
+      "col_3_value": null,
+      "source_1_text": "Could — Past ability",
+      "source_2_text": "She could read at five.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Can — Ability (সক্ষমতা)",
+      "col_2_value": "I can swim. (আমি সাঁতার কাটতে পারি।)",
+      "col_3_value": null,
+      "source_1_text": "Can — Ability",
+      "source_2_text": "I can swim.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "May — Permission (অনুমতি)",
+      "col_2_value": "May I come in? (আমি কি ভেতরে আসতে পারি?)",
+      "col_3_value": null,
+      "source_1_text": "May — Permission",
+      "source_2_text": "May I come in?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Might — Possibility (সম্ভাবনা)",
+      "col_2_value": "It might rain today. (আজ বৃষ্টি হতে পারে।)",
+      "col_3_value": null,
+      "source_1_text": "Might — Possibility",
+      "source_2_text": "It might rain today.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Must — Obligation (বাধ্যবাধকতা)",
+      "col_2_value": "You must obey the rules. (তোমাকে অবশ্যই নিয়ম মেনে চলতে হবে।)",
+      "col_3_value": null,
+      "source_1_text": "Must — Obligation",
+      "source_2_text": "You must obey the rules.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Should — Advice (উপদেশ)",
+      "col_2_value": "You should study regularly. (তোমার নিয়মিত পড়াশোনা করা উচিত।)",
+      "col_3_value": null,
+      "source_1_text": "Should — Advice",
+      "source_2_text": "You should study regularly.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Would — Polite request (বিনীত অনুরোধ)",
+      "col_2_value": "Would you help me? (তুমি কি আমাকে সাহায্য করবে?)",
+      "col_3_value": null,
+      "source_1_text": "Would — Polite request",
+      "source_2_text": "Would you help me?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Will — Future intention (ভবিষ্যৎ ইচ্ছা)",
+      "col_2_value": "I will call you tomorrow. (আমি তোমাকে আগামীকাল ফোন করব।)",
+      "col_3_value": null,
+      "source_1_text": "Will — Future intention",
+      "source_2_text": "I will call you tomorrow.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Shall — Suggestion (প্রস্তাব)",
+      "col_2_value": "Shall we go now? (আমরা কি এখন যাব?)",
+      "col_3_value": null,
+      "source_1_text": "Shall — Suggestion",
+      "source_2_text": "Shall we go now?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Ought to — Moral duty (নৈতিক দায়িত্ব)",
+      "col_2_value": "We ought to respect our parents. (আমাদের বাবা-মাকে সম্মান করা উচিত।)",
+      "col_3_value": null,
+      "source_1_text": "Ought to — Moral duty",
+      "source_2_text": "We ought to respect our parents.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Have to — Necessity (প্রয়োজন / বাধ্যবাধকতা)",
+      "col_2_value": "I have to finish my homework. (আমাকে বাড়ির কাজ শেষ করতে হবে।)",
+      "col_3_value": null,
+      "source_1_text": "Have to — Necessity",
+      "source_2_text": "I have to finish my homework.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Has to — Necessity (প্রয়োজন / বাধ্যবাধকতা)",
+      "col_2_value": "She has to go to school. (তাকে স্কুলে যেতে হবে।)",
+      "col_3_value": null,
+      "source_1_text": "Has to — Necessity",
+      "source_2_text": "She has to go to school.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Had to — Past necessity (অতীতের বাধ্যবাধকতা)",
+      "col_2_value": "He had to work late. (তাকে দেরি পর্যন্ত কাজ করতে হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "Had to — Past necessity",
+      "source_2_text": "He had to work late.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Need to — Necessity (প্রয়োজন)",
+      "col_2_value": "You need to practise daily. (তোমার প্রতিদিন অনুশীলন করা প্রয়োজন।)",
+      "col_3_value": null,
+      "source_1_text": "Need to — Necessity",
+      "source_2_text": "You need to practise daily.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Dare — Courage (সাহস)",
+      "col_2_value": "He dare not speak against them. (সে তাদের বিরুদ্ধে কথা বলার সাহস করে না।)",
+      "col_3_value": null,
+      "source_1_text": "Dare — Courage",
+      "source_2_text": "He dare not speak against them.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Could — Polite request (বিনীত অনুরোধ)",
+      "col_2_value": "Could you open the door? (তুমি কি দরজাটি খুলে দেবে?)",
+      "col_3_value": null,
+      "source_1_text": "Could — Polite request",
+      "source_2_text": "Could you open the door?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Can — Permission (অনুমতি)",
+      "col_2_value": "Can I use your phone? (আমি কি তোমার ফোন ব্যবহার করতে পারি?)",
+      "col_3_value": null,
+      "source_1_text": "Can — Permission",
+      "source_2_text": "Can I use your phone?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Must — Strong certainty (দৃঢ় নিশ্চয়তা)",
+      "col_2_value": "She must be tired. (তার নিশ্চয়ই ক্লান্ত লাগছে।)",
+      "col_3_value": null,
+      "source_1_text": "Must — Strong certainty",
+      "source_2_text": "She must be tired.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Would — Imaginary situation (কাল্পনিক পরিস্থিতি)",
+      "col_2_value": "I would travel if I had money. (আমার টাকা থাকলে আমি ভ্রমণ করতাম।)",
+      "col_3_value": null,
+      "source_1_text": "Would — Imaginary situation",
+      "source_2_text": "I would travel if I had money.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "May — Wish (শুভকামনা)",
+      "col_2_value": "May you succeed in life. (তুমি জীবনে সফল হও।)",
+      "col_3_value": null,
+      "source_1_text": "May — Wish",
+      "source_2_text": "May you succeed in life.",
+      "source_3_text": null
+    }
+  ]
+}

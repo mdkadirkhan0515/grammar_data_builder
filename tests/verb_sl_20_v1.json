@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 1,
+  "Content": [
+    {
+      "col_1_value": "Go (যাওয়া)",
+      "col_2_value": "Went (গিয়েছিল)",
+      "col_3_value": "Gone (গিয়েছে)",
+      "source_1_text": "Go",
+      "source_2_text": "Went",
+      "source_3_text": "Gone"
+    },
+    {
+      "col_1_value": "Come (আসা)",
+      "col_2_value": "Came (এসেছিল)",
+      "col_3_value": "Come (এসেছে)",
+      "source_1_text": "Come",
+      "source_2_text": "Came",
+      "source_3_text": "Come"
+    },
+    {
+      "col_1_value": "Eat (খাওয়া)",
+      "col_2_value": "Ate (খেয়েছিল)",
+      "col_3_value": "Eaten (খেয়েছে)",
+      "source_1_text": "Eat",
+      "source_2_text": "Ate",
+      "source_3_text": "Eaten"
+    },
+    {
+      "col_1_value": "Drink (পান করা)",
+      "col_2_value": "Drank (পান করেছিল)",
+      "col_3_value": "Drunk (পান করেছে)",
+      "source_1_text": "Drink",
+      "source_2_text": "Drank",
+      "source_3_text": "Drunk"
+    },
+    {
+      "col_1_value": "See (দেখা)",
+      "col_2_value": "Saw (দেখেছিল)",
+      "col_3_value": "Seen (দেখেছে)",
+      "source_1_text": "See",
+      "source_2_text": "Saw",
+      "source_3_text": "Seen"
+    },
+    {
+      "col_1_value": "Write (লেখা)",
+      "col_2_value": "Wrote (লিখেছিল)",
+      "col_3_value": "Written (লিখেছে)",
+      "source_1_text": "Write",
+      "source_2_text": "Wrote",
+      "source_3_text": "Written"
+    },
+    {
+      "col_1_value": "Read (পড়া)",
+      "col_2_value": "Read (পড়েছিল)",
+      "col_3_value": "Read (পড়েছে)",
+      "source_1_text": "Read",
+      "source_2_text": "Read",
+      "source_3_text": "Read"
+    },
+    {
+      "col_1_value": "Speak (কথা বলা)",
+      "col_2_value": "Spoke (কথা বলেছিল)",
+      "col_3_value": "Spoken (কথা বলেছে)",
+      "source_1_text": "Speak",
+      "source_2_text": "Spoke",
+      "source_3_text": "Spoken"
+    },
+    {
+      "col_1_value": "Take (নেওয়া)",
+      "col_2_value": "Took (নিয়েছিল)",
+      "col_3_value": "Taken (নিয়েছে)",
+      "source_1_text": "Take",
+      "source_2_text": "Took",
+      "source_3_text": "Taken"
+    },
+    {
+      "col_1_value": "Give (দেওয়া)",
+      "col_2_value": "Gave (দিয়েছিল)",
+      "col_3_value": "Given (দিয়েছে)",
+      "source_1_text": "Give",
+      "source_2_text": "Gave",
+      "source_3_text": "Given"
+    },
+    {
+      "col_1_value": "Make (তৈরি করা)",
+      "col_2_value": "Made (তৈরি করেছিল)",
+      "col_3_value": "Made (তৈরি করেছে)",
+      "source_1_text": "Make",
+      "source_2_text": "Made",
+      "source_3_text": "Made"
+    },
+    {
+      "col_1_value": "Do (করা)",
+      "col_2_value": "Did (করেছিল)",
+      "col_3_value": "Done (করেছে)",
+      "source_1_text": "Do",
+      "source_2_text": "Did",
+      "source_3_text": "Done"
+    },
+    {
+      "col_1_value": "Get (পাওয়া)",
+      "col_2_value": "Got (পেয়েছিল)",
+      "col_3_value": "Got (পেয়েছে)",
+      "source_1_text": "Get",
+      "source_2_text": "Got",
+      "source_3_text": "Got"
+    },
+    {
+      "col_1_value": "Know (জানা)",
+      "col_2_value": "Knew (জেনেছিল)",
+      "col_3_value": "Known (জেনেছে)",
+      "source_1_text": "Know",
+      "source_2_text": "Knew",
+      "source_3_text": "Known"
+    },
+    {
+      "col_1_value": "Think (চিন্তা করা)",
+      "col_2_value": "Thought (চিন্তা করেছিল)",
+      "col_3_value": "Thought (চিন্তা করেছে)",
+      "source_1_text": "Think",
+      "source_2_text": "Thought",
+      "source_3_text": "Thought"
+    },
+    {
+      "col_1_value": "Buy (কেনা)",
+      "col_2_value": "Bought (কিনেছিল)",
+      "col_3_value": "Bought (কিনেছে)",
+      "source_1_text": "Buy",
+      "source_2_text": "Bought",
+      "source_3_text": "Bought"
+    },
+    {
+      "col_1_value": "Bring (নিয়ে আসা)",
+      "col_2_value": "Brought (নিয়ে এসেছিল)",
+      "col_3_value": "Brought (নিয়ে এসেছে)",
+      "source_1_text": "Bring",
+      "source_2_text": "Brought",
+      "source_3_text": "Brought"
+    },
+    {
+      "col_1_value": "Find (খুঁজে পাওয়া)",
+      "col_2_value": "Found (খুঁজে পেয়েছিল)",
+      "col_3_value": "Found (খুঁজে পেয়েছে)",
+      "source_1_text": "Find",
+      "source_2_text": "Found",
+      "source_3_text": "Found"
+    },
+    {
+      "col_1_value": "Run (দৌড়ানো)",
+      "col_2_value": "Ran (দৌড়েছিল)",
+      "col_3_value": "Run (দৌড়েছে)",
+      "source_1_text": "Run",
+      "source_2_text": "Ran",
+      "source_3_text": "Run"
+    },
+    {
+      "col_1_value": "Sleep (ঘুমানো)",
+      "col_2_value": "Slept (ঘুমিয়েছিল)",
+      "col_3_value": "Slept (ঘুমিয়েছে)",
+      "source_1_text": "Sleep",
+      "source_2_text": "Slept",
+      "source_3_text": "Slept"
+    }
+  ]
+}

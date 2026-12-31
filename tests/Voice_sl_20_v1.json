@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 19,
+  "Content": [
+    {
+      "col_1_value": "He writes a letter. (সে একটি চিঠি লেখে।)",
+      "col_2_value": "A letter is written by him. (তার দ্বারা একটি চিঠি লেখা হয়।)",
+      "col_3_value": null,
+      "source_1_text": "He writes a letter.",
+      "source_2_text": "A letter is written by him.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She reads a book. (সে একটি বই পড়ে।)",
+      "col_2_value": "A book is read by her. (তার দ্বারা একটি বই পড়া হয়।)",
+      "col_3_value": null,
+      "source_1_text": "She reads a book.",
+      "source_2_text": "A book is read by her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "They play football. (তারা ফুটবল খেলে।)",
+      "col_2_value": "Football is played by them. (তাদের দ্বারা ফুটবল খেলা হয়।)",
+      "col_3_value": null,
+      "source_1_text": "They play football.",
+      "source_2_text": "Football is played by them.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "I eat rice. (আমি ভাত খাই।)",
+      "col_2_value": "Rice is eaten by me. (আমার দ্বারা ভাত খাওয়া হয়।)",
+      "col_3_value": null,
+      "source_1_text": "I eat rice.",
+      "source_2_text": "Rice is eaten by me.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The teacher teaches English. (শিক্ষক ইংরেজি পড়ান।)",
+      "col_2_value": "English is taught by the teacher. (শিক্ষকের দ্বারা ইংরেজি পড়ানো হয়।)",
+      "col_3_value": null,
+      "source_1_text": "The teacher teaches English.",
+      "source_2_text": "English is taught by the teacher.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He is writing a letter. (সে একটি চিঠি লিখছে।)",
+      "col_2_value": "A letter is being written by him. (তার দ্বারা একটি চিঠি লেখা হচ্ছে।)",
+      "col_3_value": null,
+      "source_1_text": "He is writing a letter.",
+      "source_2_text": "A letter is being written by him.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She is cooking food. (সে খাবার রান্না করছে।)",
+      "col_2_value": "Food is being cooked by her. (তার দ্বারা খাবার রান্না করা হচ্ছে।)",
+      "col_3_value": null,
+      "source_1_text": "She is cooking food.",
+      "source_2_text": "Food is being cooked by her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "They are building a house. (তারা একটি বাড়ি তৈরি করছে।)",
+      "col_2_value": "A house is being built by them. (তাদের দ্বারা একটি বাড়ি তৈরি করা হচ্ছে।)",
+      "col_3_value": null,
+      "source_1_text": "They are building a house.",
+      "source_2_text": "A house is being built by them.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He has finished the work. (সে কাজটি শেষ করেছে।)",
+      "col_2_value": "The work has been finished by him. (তার দ্বারা কাজটি শেষ করা হয়েছে।)",
+      "col_3_value": null,
+      "source_1_text": "He has finished the work.",
+      "source_2_text": "The work has been finished by him.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She has washed the clothes. (সে কাপড়গুলো ধুয়েছে।)",
+      "col_2_value": "The clothes have been washed by her. (তার দ্বারা কাপড়গুলো ধোয়া হয়েছে।)",
+      "col_3_value": null,
+      "source_1_text": "She has washed the clothes.",
+      "source_2_text": "The clothes have been washed by her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He wrote a letter. (সে একটি চিঠি লিখেছিল।)",
+      "col_2_value": "A letter was written by him. (তার দ্বারা একটি চিঠি লেখা হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "He wrote a letter.",
+      "source_2_text": "A letter was written by him.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "They built a bridge. (তারা একটি সেতু তৈরি করেছিল।)",
+      "col_2_value": "A bridge was built by them. (তাদের দ্বারা একটি সেতু তৈরি করা হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "They built a bridge.",
+      "source_2_text": "A bridge was built by them.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She was singing a song. (সে একটি গান গাইছিল।)",
+      "col_2_value": "A song was being sung by her. (তার দ্বারা একটি গান গাওয়া হচ্ছিল।)",
+      "col_3_value": null,
+      "source_1_text": "She was singing a song.",
+      "source_2_text": "A song was being sung by her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "He had completed the task. (সে কাজটি সম্পন্ন করেছিল।)",
+      "col_2_value": "The task had been completed by him. (তার দ্বারা কাজটি সম্পন্ন করা হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "He had completed the task.",
+      "source_2_text": "The task had been completed by him.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "They will build a school. (তারা একটি স্কুল তৈরি করবে।)",
+      "col_2_value": "A school will be built by them. (তাদের দ্বারা একটি স্কুল তৈরি করা হবে।)",
+      "col_3_value": null,
+      "source_1_text": "They will build a school.",
+      "source_2_text": "A school will be built by them.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "She can solve the problem. (সে সমস্যাটি সমাধান করতে পারে।)",
+      "col_2_value": "The problem can be solved by her. (তার দ্বারা সমস্যাটি সমাধান করা যায়।)",
+      "col_3_value": null,
+      "source_1_text": "She can solve the problem.",
+      "source_2_text": "The problem can be solved by her.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "You should respect your parents. (তোমার বাবা-মাকে সম্মান করা উচিত।)",
+      "col_2_value": "Your parents should be respected by you. (তোমার দ্বারা বাবা-মাকে সম্মান করা উচিত।)",
+      "col_3_value": null,
+      "source_1_text": "You should respect your parents.",
+      "source_2_text": "Your parents should be respected by you.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "The police arrested the thief. (পুলিশ চোরটিকে গ্রেপ্তার করেছিল।)",
+      "col_2_value": "The thief was arrested by the police. (পুলিশের দ্বারা চোরটিকে গ্রেপ্তার করা হয়েছিল।)",
+      "col_3_value": null,
+      "source_1_text": "The police arrested the thief.",
+      "source_2_text": "The thief was arrested by the police.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Someone has stolen my bag. (কেউ আমার ব্যাগ চুরি করেছে।)",
+      "col_2_value": "My bag has been stolen. (আমার ব্যাগ চুরি হয়েছে।)",
+      "col_3_value": null,
+      "source_1_text": "Someone has stolen my bag.",
+      "source_2_text": "My bag has been stolen.",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Open the door. (দরজাটি খোলো।)",
+      "col_2_value": "Let the door be opened. (দরজাটি খোলা হোক।)",
+      "col_3_value": null,
+      "source_1_text": "Open the door.",
+      "source_2_text": "Let the door be opened.",
+      "source_3_text": null
+    }
+  ]
+}

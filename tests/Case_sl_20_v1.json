@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 13,
+  "Content": [
+    {
+      "col_1_value": "You (তুমি - কর্তা)",
+      "col_2_value": "You (তোমাকে - কর্ম)",
+      "col_3_value": "Yours (তোমারটি - অধিকার)",
+      "source_1_text": "You",
+      "source_2_text": "You",
+      "source_3_text": "Yours"
+    },
+    {
+      "col_1_value": "I (আমি - কর্তা)",
+      "col_2_value": "Me (আমাকে - কর্ম)",
+      "col_3_value": "Mine (আমারটি - অধিকার)",
+      "source_1_text": "I",
+      "source_2_text": "Me",
+      "source_3_text": "Mine"
+    },
+    {
+      "col_1_value": "He (সে - পুরুষ - কর্তা)",
+      "col_2_value": "Him (তাকে - পুরুষ - কর্ম)",
+      "col_3_value": "His (তারটি - পুরুষ - অধিকার)",
+      "source_1_text": "He",
+      "source_2_text": "Him",
+      "source_3_text": "His"
+    },
+    {
+      "col_1_value": "She (সে - নারী - কর্তা)",
+      "col_2_value": "Her (তাকে - নারী - কর্ম)",
+      "col_3_value": "Hers (তারটি - নারী - অধিকার)",
+      "source_1_text": "She",
+      "source_2_text": "Her",
+      "source_3_text": "Hers"
+    },
+    {
+      "col_1_value": "We (আমরা - কর্তা)",
+      "col_2_value": "Us (আমাদেরকে - কর্ম)",
+      "col_3_value": "Ours (আমাদেরটি - অধিকার)",
+      "source_1_text": "We",
+      "source_2_text": "Us",
+      "source_3_text": "Ours"
+    },
+    {
+      "col_1_value": "They (তারা - কর্তা)",
+      "col_2_value": "Them (তাদেরকে - কর্ম)",
+      "col_3_value": "Theirs (তাদেরটি - অধিকার)",
+      "source_1_text": "They",
+      "source_2_text": "Them",
+      "source_3_text": "Theirs"
+    },
+    {
+      "col_1_value": "It (এটি - কর্তা)",
+      "col_2_value": "It (এটিকে - কর্ম)",
+      "col_3_value": "Its (এটির - অধিকার)",
+      "source_1_text": "It",
+      "source_2_text": "It",
+      "source_3_text": "Its"
+    },
+    {
+      "col_1_value": "My (আমার)",
+      "col_2_value": "Your (তোমার)",
+      "col_3_value": "His (তার - পুরুষ)",
+      "source_1_text": "My",
+      "source_2_text": "Your",
+      "source_3_text": "His"
+    },
+    {
+      "col_1_value": "Her (তার - নারী)",
+      "col_2_value": "Our (আমাদের)",
+      "col_3_value": "Their (তাদের)",
+      "source_1_text": "Her",
+      "source_2_text": "Our",
+      "source_3_text": "Their"
+    },
+    {
+      "col_1_value": "Myself (আমি নিজেকে)",
+      "col_2_value": "Yourself (তুমি নিজেকে)",
+      "col_3_value": "Himself (সে নিজেকে - পুরুষ)",
+      "source_1_text": "Myself",
+      "source_2_text": "Yourself",
+      "source_3_text": "Himself"
+    },
+    {
+      "col_1_value": "Herself (সে নিজেকে - নারী)",
+      "col_2_value": "Ourselves (আমরা নিজেদেরকে)",
+      "col_3_value": "Themselves (তারা নিজেদেরকে)",
+      "source_1_text": "Herself",
+      "source_2_text": "Ourselves",
+      "source_3_text": "Themselves"
+    },
+    {
+      "col_1_value": "Whom (কাকে)",
+      "col_2_value": "Who (কে)",
+      "col_3_value": "Whose (কার)",
+      "source_1_text": "Whom",
+      "source_2_text": "Who",
+      "source_3_text": "Whose"
+    },
+    {
+      "col_1_value": "Someone (কাউকে)",
+      "col_2_value": "Anyone (যে কাউকে)",
+      "col_3_value": "Everyone (সবাইকে)",
+      "source_1_text": "Someone",
+      "source_2_text": "Anyone",
+      "source_3_text": "Everyone"
+    },
+    {
+      "col_1_value": "Nobody (কাউকে নয়)",
+      "col_2_value": "Somebody (কাউকে একজন)",
+      "col_3_value": "Anybody (যে কাউকে)",
+      "source_1_text": "Nobody",
+      "source_2_text": "Somebody",
+      "source_3_text": "Anybody"
+    },
+    {
+      "col_1_value": "Each other (একে অপরকে)",
+      "col_2_value": "One another (পরস্পরকে)",
+      "col_3_value": "One (একজনকে)",
+      "source_1_text": "Each other",
+      "source_2_text": "One another",
+      "source_3_text": "One"
+    },
+    {
+      "col_1_value": "This (এটি - কর্তা)",
+      "col_2_value": "That (ওটি - কর্তা)",
+      "col_3_value": "These (এগুলো - কর্তা)",
+      "source_1_text": "This",
+      "source_2_text": "That",
+      "source_3_text": "These"
+    },
+    {
+      "col_1_value": "Those (ওগুলো - কর্তা)",
+      "col_2_value": "Which (কোনটি)",
+      "col_3_value": "What (কী)",
+      "source_1_text": "Those",
+      "source_2_text": "Which",
+      "source_3_text": "What"
+    },
+    {
+      "col_1_value": "Both (উভয় - কর্তা)",
+      "col_2_value": "All (সবাই - কর্তা)",
+      "col_3_value": "None (কেউ নয় - কর্তা)",
+      "source_1_text": "Both",
+      "source_2_text": "All",
+      "source_3_text": "None"
+    },
+    {
+      "col_1_value": "Many (অনেকে - কর্তা)",
+      "col_2_value": "Few (অল্প কয়েকজন - কর্তা)",
+      "col_3_value": "Several (বেশ কয়েকজন - কর্তা)",
+      "source_1_text": "Many",
+      "source_2_text": "Few",
+      "source_3_text": "Several"
+    },
+    {
+      "col_1_value": "One another (পরস্পরের - অধিকার)",
+      "col_2_value": "Each other's (একে অপরের - অধিকার)",
+      "col_3_value": "Whose (যার - অধিকার)",
+      "source_1_text": "One another's",
+      "source_2_text": "Each other's",
+      "source_3_text": "Whose"
+    }
+  ]
+}

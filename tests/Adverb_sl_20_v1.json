@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 17,
+  "Content": [
+    {
+      "col_1_value": "Very (খুব)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She is very kind. (সে খুব দয়ালু।)",
+      "source_1_text": "Very",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "She is very kind."
+    },
+    {
+      "col_1_value": "Quickly (দ্রুত)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He runs quickly. (সে দ্রুত দৌড়ায়।)",
+      "source_1_text": "Quickly",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "He runs quickly."
+    },
+    {
+      "col_1_value": "Slowly (ধীরে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The old man walks slowly. (বৃদ্ধ লোকটি ধীরে হাঁটেন।)",
+      "source_1_text": "Slowly",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "The old man walks slowly."
+    },
+    {
+      "col_1_value": "Carefully (সাবধানে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She writes carefully. (সে সাবধানে লেখে।)",
+      "source_1_text": "Carefully",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "She writes carefully."
+    },
+    {
+      "col_1_value": "Yesterday (গতকাল)",
+      "col_2_value": "Adverb of Time (কালবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "I met him yesterday. (আমি গতকাল তার সঙ্গে দেখা করেছি।)",
+      "source_1_text": "Yesterday",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "I met him yesterday."
+    },
+    {
+      "col_1_value": "Today (আজ)",
+      "col_2_value": "Adverb of Time (কালবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She is busy today. (সে আজ ব্যস্ত।)",
+      "source_1_text": "Today",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "She is busy today."
+    },
+    {
+      "col_1_value": "Tomorrow (আগামীকাল)",
+      "col_2_value": "Adverb of Time (কালবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "We will go tomorrow. (আমরা আগামীকাল যাব।)",
+      "source_1_text": "Tomorrow",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "We will go tomorrow."
+    },
+    {
+      "col_1_value": "Here (এখানে)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Come here. (এখানে এসো।)",
+      "source_1_text": "Here",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "Come here."
+    },
+    {
+      "col_1_value": "There (সেখানে)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He lives there. (সে সেখানে বাস করে।)",
+      "source_1_text": "There",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "He lives there."
+    },
+    {
+      "col_1_value": "Everywhere (সর্বত্র)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "Flowers are everywhere. (সর্বত্র ফুল রয়েছে।)",
+      "source_1_text": "Everywhere",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "Flowers are everywhere."
+    },
+    {
+      "col_1_value": "Always (সবসময়)",
+      "col_2_value": "Adverb of Frequency (ঘনত্ববাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "He always speaks the truth. (সে সবসময় সত্য কথা বলে।)",
+      "source_1_text": "Always",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "He always speaks the truth."
+    },
+    {
+      "col_1_value": "Never (কখনোই না)",
+      "col_2_value": "Adverb of Frequency (ঘনত্ববাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She never tells lies. (সে কখনো মিথ্যা বলে না।)",
+      "source_1_text": "Never",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "She never tells lies."
+    },
+    {
+      "col_1_value": "Often (প্রায়ই)",
+      "col_2_value": "Adverb of Frequency (ঘনত্ববাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "We often play football. (আমরা প্রায়ই ফুটবল খেলি।)",
+      "source_1_text": "Often",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "We often play football."
+    },
+    {
+      "col_1_value": "Sometimes (মাঝে মাঝে)",
+      "col_2_value": "Adverb of Frequency (ঘনত্ববাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "I sometimes read books. (আমি মাঝে মাঝে বই পড়ি।)",
+      "source_1_text": "Sometimes",
+      "source_2_text": "Adverb of Frequency",
+      "source_3_text": "I sometimes read books."
+    },
+    {
+      "col_1_value": "Too (অতিরিক্ত)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The tea is too hot. (চা অতিরিক্ত গরম।)",
+      "source_1_text": "Too",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "The tea is too hot."
+    },
+    {
+      "col_1_value": "Quite (বেশ / যথেষ্ট)",
+      "col_2_value": "Adverb of Degree (মাত্রাবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The movie is quite interesting. (সিনেমাটি বেশ মজার।)",
+      "source_1_text": "Quite",
+      "source_2_text": "Adverb of Degree",
+      "source_3_text": "The movie is quite interesting."
+    },
+    {
+      "col_1_value": "Well (ভালোভাবে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "She sings well. (সে ভালো গান গায়।)",
+      "source_1_text": "Well",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "She sings well."
+    },
+    {
+      "col_1_value": "Loudly (জোরে)",
+      "col_2_value": "Adverb of Manner (রীতিবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "They shouted loudly. (তারা জোরে চিৎকার করেছিল।)",
+      "source_1_text": "Loudly",
+      "source_2_text": "Adverb of Manner",
+      "source_3_text": "They shouted loudly."
+    },
+    {
+      "col_1_value": "Upstairs (উপরতলায়)",
+      "col_2_value": "Adverb of Place (স্থানবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "My room is upstairs. (আমার ঘর উপরতলায়।)",
+      "source_1_text": "Upstairs",
+      "source_2_text": "Adverb of Place",
+      "source_3_text": "My room is upstairs."
+    },
+    {
+      "col_1_value": "Soon (শীঘ্রই)",
+      "col_2_value": "Adverb of Time (কালবাচক ক্রিয়াবিশেষণ)",
+      "col_3_value": "The train will arrive soon. (ট্রেনটি শীঘ্রই পৌঁছাবে।)",
+      "source_1_text": "Soon",
+      "source_2_text": "Adverb of Time",
+      "source_3_text": "The train will arrive soon."
+    }
+  ]
+}

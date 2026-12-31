@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 11,
+  "Content": [
+    {
+      "col_1_value": "What (কী)",
+      "col_2_value": "What is your name? (তোমার নাম কী?)",
+      "col_3_value": null,
+      "source_1_text": "What",
+      "source_2_text": "What is your name?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Who (কে)",
+      "col_2_value": "Who are you? (তুমি কে?)",
+      "col_3_value": null,
+      "source_1_text": "Who",
+      "source_2_text": "Who are you?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Whom (কাকে)",
+      "col_2_value": "Whom did you call? (তুমি কাকে ফোন করেছিলে?)",
+      "col_3_value": null,
+      "source_1_text": "Whom",
+      "source_2_text": "Whom did you call?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Whose (কার)",
+      "col_2_value": "Whose book is this? (এটি কার বই?)",
+      "col_3_value": null,
+      "source_1_text": "Whose",
+      "source_2_text": "Whose book is this?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Which (কোনটি / কোন)",
+      "col_2_value": "Which one do you want? (তুমি কোনটি চাও?)",
+      "col_3_value": null,
+      "source_1_text": "Which",
+      "source_2_text": "Which one do you want?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "When (কখন)",
+      "col_2_value": "When will you come? (তুমি কখন আসবে?)",
+      "col_3_value": null,
+      "source_1_text": "When",
+      "source_2_text": "When will you come?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Where (কোথায়)",
+      "col_2_value": "Where do you live? (তুমি কোথায় থাকো?)",
+      "col_3_value": null,
+      "source_1_text": "Where",
+      "source_2_text": "Where do you live?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "Why (কেন)",
+      "col_2_value": "Why are you crying? (তুমি কাঁদছ কেন?)",
+      "col_3_value": null,
+      "source_1_text": "Why",
+      "source_2_text": "Why are you crying?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How (কীভাবে / কেমন)",
+      "col_2_value": "How are you? (তুমি কেমন আছ?)",
+      "col_3_value": null,
+      "source_1_text": "How",
+      "source_2_text": "How are you?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How many (কতগুলো)",
+      "col_2_value": "How many books do you have? (তোমার কয়টি বই আছে?)",
+      "col_3_value": null,
+      "source_1_text": "How many",
+      "source_2_text": "How many books do you have?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How much (কত / কতটুকু)",
+      "col_2_value": "How much money do you need? (তোমার কত টাকা প্রয়োজন?)",
+      "col_3_value": null,
+      "source_1_text": "How much",
+      "source_2_text": "How much money do you need?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How long (কতক্ষণ / কত লম্বা)",
+      "col_2_value": "How long will you stay? (তুমি কতক্ষণ থাকবে?)",
+      "col_3_value": null,
+      "source_1_text": "How long",
+      "source_2_text": "How long will you stay?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How far (কত দূর)",
+      "col_2_value": "How far is the school? (স্কুলটি কত দূরে?)",
+      "col_3_value": null,
+      "source_1_text": "How far",
+      "source_2_text": "How far is the school?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How often (কতবার / কত ঘন ঘন)",
+      "col_2_value": "How often do you exercise? (তুমি কত ঘন ঘন ব্যায়াম করো?)",
+      "col_3_value": null,
+      "source_1_text": "How often",
+      "source_2_text": "How often do you exercise?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How old (কত বছর বয়স)",
+      "col_2_value": "How old are you? (তোমার বয়স কত?)",
+      "col_3_value": null,
+      "source_1_text": "How old",
+      "source_2_text": "How old are you?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How many times (কতবার)",
+      "col_2_value": "How many times have you visited Dhaka? (তুমি কতবার ঢাকা ভ্রমণ করেছ?)",
+      "col_3_value": null,
+      "source_1_text": "How many times",
+      "source_2_text": "How many times have you visited Dhaka?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How soon (কত শীঘ্র)",
+      "col_2_value": "How soon can you finish it? (তুমি কত শীঘ্র এটি শেষ করতে পারবে?)",
+      "col_3_value": null,
+      "source_1_text": "How soon",
+      "source_2_text": "How soon can you finish it?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How deep (কত গভীর)",
+      "col_2_value": "How deep is the river? (নদীটি কত গভীর?)",
+      "col_3_value": null,
+      "source_1_text": "How deep",
+      "source_2_text": "How deep is the river?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How high (কত উঁচু)",
+      "col_2_value": "How high is the mountain? (পাহাড়টি কত উঁচু?)",
+      "col_3_value": null,
+      "source_1_text": "How high",
+      "source_2_text": "How high is the mountain?",
+      "source_3_text": null
+    },
+    {
+      "col_1_value": "How well (কতটা ভালোভাবে)",
+      "col_2_value": "How well can you speak English? (তুমি কতটা ভালো ইংরেজি বলতে পারো?)",
+      "col_3_value": null,
+      "source_1_text": "How well",
+      "source_2_text": "How well can you speak English?",
+      "source_3_text": null
+    }
+  ]
+}

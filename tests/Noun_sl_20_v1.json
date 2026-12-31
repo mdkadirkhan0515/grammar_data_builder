@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 8,
+  "Content": [
+    {
+      "col_1_value": "Nile (নীল নদ)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "The Nile is a long river. (নীল নদ দীর্ঘ নদী।)",
+      "source_1_text": "Nile",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "The Nile is a long river."
+    },
+    {
+      "col_1_value": "Rahim (রহিম)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Rahim is a good boy. (রহিম একজন ভালো ছেলে।)",
+      "source_1_text": "Rahim",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Rahim is a good boy."
+    },
+    {
+      "col_1_value": "Dhaka (ঢাকা)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Dhaka is the capital of Bangladesh. (ঢাকা বাংলাদেশের রাজধানী।)",
+      "source_1_text": "Dhaka",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Dhaka is the capital of Bangladesh."
+    },
+    {
+      "col_1_value": "Bangladesh (বাংলাদেশ)",
+      "col_2_value": "Proper Noun (নামবাচক বিশেষ্য)",
+      "col_3_value": "Bangladesh is a beautiful country. (বাংলাদেশ একটি সুন্দর দেশ।)",
+      "source_1_text": "Bangladesh",
+      "source_2_text": "Proper Noun",
+      "source_3_text": "Bangladesh is a beautiful country."
+    },
+    {
+      "col_1_value": "Book (বই)",
+      "col_2_value": "Common Noun (জাতিবাচক বিশেষ্য)",
+      "col_3_value": "I read a book. (আমি একটি বই পড়ি।)",
+      "source_1_text": "Book",
+      "source_2_text": "Common Noun",
+      "source_3_text": "I read a book."
+    },
+    {
+      "col_1_value": "Teacher (শিক্ষক)",
+      "col_2_value": "Common Noun (জাতিবাচক বিশেষ্য)",
+      "col_3_value": "The teacher teaches us English. (শিক্ষক আমাদের ইংরেজি শেখান।)",
+      "source_1_text": "Teacher",
+      "source_2_text": "Common Noun",
+      "source_3_text": "The teacher teaches us English."
+    },
+    {
+      "col_1_value": "Bird (পাখি)",
+      "col_2_value": "Common Noun (জাতিবাচক বিশেষ্য)",
+      "col_3_value": "A bird is flying in the sky. (একটি পাখি আকাশে উড়ছে।)",
+      "source_1_text": "Bird",
+      "source_2_text": "Common Noun",
+      "source_3_text": "A bird is flying in the sky."
+    },
+    {
+      "col_1_value": "River (নদী)",
+      "col_2_value": "Common Noun (জাতিবাচক বিশেষ্য)",
+      "col_3_value": "The river flows slowly. (নদীটি ধীরে প্রবাহিত হয়।)",
+      "source_1_text": "River",
+      "source_2_text": "Common Noun",
+      "source_3_text": "The river flows slowly."
+    },
+    {
+      "col_1_value": "Team (দল)",
+      "col_2_value": "Collective Noun (সমষ্টিবাচক বিশেষ্য)",
+      "col_3_value": "Our team won the match. (আমাদের দল খেলায় জিতেছে।)",
+      "source_1_text": "Team",
+      "source_2_text": "Collective Noun",
+      "source_3_text": "Our team won the match."
+    },
+    {
+      "col_1_value": "Family (পরিবার)",
+      "col_2_value": "Collective Noun (সমষ্টিবাচক বিশেষ্য)",
+      "col_3_value": "My family lives in a village. (আমার পরিবার একটি গ্রামে বাস করে।)",
+      "source_1_text": "Family",
+      "source_2_text": "Collective Noun",
+      "source_3_text": "My family lives in a village."
+    },
+    {
+      "col_1_value": "Army (সেনাবাহিনী)",
+      "col_2_value": "Collective Noun (সমষ্টিবাচক বিশেষ্য)",
+      "col_3_value": "The army protects the country. (সেনাবাহিনী দেশকে রক্ষা করে।)",
+      "source_1_text": "Army",
+      "source_2_text": "Collective Noun",
+      "source_3_text": "The army protects the country."
+    },
+    {
+      "col_1_value": "Crowd (জনতা)",
+      "col_2_value": "Collective Noun (সমষ্টিবাচক বিশেষ্য)",
+      "col_3_value": "A large crowd gathered there. (সেখানে একটি বড় জনতা জড়ো হয়েছিল।)",
+      "source_1_text": "Crowd",
+      "source_2_text": "Collective Noun",
+      "source_3_text": "A large crowd gathered there."
+    },
+    {
+      "col_1_value": "Gold (সোনা)",
+      "col_2_value": "Material Noun (বস্তুবাচক বিশেষ্য)",
+      "col_3_value": "Gold is a precious metal. (সোনা একটি মূল্যবান ধাতু।)",
+      "source_1_text": "Gold",
+      "source_2_text": "Material Noun",
+      "source_3_text": "Gold is a precious metal."
+    },
+    {
+      "col_1_value": "Water (পানি)",
+      "col_2_value": "Material Noun (বস্তুবাচক বিশেষ্য)",
+      "col_3_value": "Water is essential for life. (পানি জীবনের জন্য অপরিহার্য।)",
+      "source_1_text": "Water",
+      "source_2_text": "Material Noun",
+      "source_3_text": "Water is essential for life."
+    },
+    {
+      "col_1_value": "Iron (লোহা)",
+      "col_2_value": "Material Noun (বস্তুবাচক বিশেষ্য)",
+      "col_3_value": "Iron is used to make tools. (লোহা দিয়ে যন্ত্রপাতি তৈরি করা হয়।)",
+      "source_1_text": "Iron",
+      "source_2_text": "Material Noun",
+      "source_3_text": "Iron is used to make tools."
+    },
+    {
+      "col_1_value": "Honesty (সততা)",
+      "col_2_value": "Abstract Noun (ভাববাচক বিশেষ্য)",
+      "col_3_value": "Honesty is the best policy. (সততাই সর্বোৎকৃষ্ট পন্থা।)",
+      "source_1_text": "Honesty",
+      "source_2_text": "Abstract Noun",
+      "source_3_text": "Honesty is the best policy."
+    },
+    {
+      "col_1_value": "Happiness (সুখ)",
+      "col_2_value": "Abstract Noun (ভাববাচক বিশেষ্য)",
+      "col_3_value": "Happiness makes life beautiful. (সুখ জীবনকে সুন্দর করে।)",
+      "source_1_text": "Happiness",
+      "source_2_text": "Abstract Noun",
+      "source_3_text": "Happiness makes life beautiful."
+    },
+    {
+      "col_1_value": "Kindness (দয়া)",
+      "col_2_value": "Abstract Noun (ভাববাচক বিশেষ্য)",
+      "col_3_value": "Kindness is a great virtue. (দয়া একটি মহৎ গুণ।)",
+      "source_1_text": "Kindness",
+      "source_2_text": "Abstract Noun",
+      "source_3_text": "Kindness is a great virtue."
+    },
+    {
+      "col_1_value": "Childhood (শৈশব)",
+      "col_2_value": "Abstract Noun (ভাববাচক বিশেষ্য)",
+      "col_3_value": "Childhood is a memorable time. (শৈশব একটি স্মরণীয় সময়।)",
+      "source_1_text": "Childhood",
+      "source_2_text": "Abstract Noun",
+      "source_3_text": "Childhood is a memorable time."
+    },
+    {
+      "col_1_value": "Beauty (সৌন্দর্য)",
+      "col_2_value": "Abstract Noun (ভাববাচক বিশেষ্য)",
+      "col_3_value": "Beauty attracts everyone. (সৌন্দর্য সবাইকে আকর্ষণ করে।)",
+      "source_1_text": "Beauty",
+      "source_2_text": "Abstract Noun",
+      "source_3_text": "Beauty attracts everyone."
+    }
+  ]
+}

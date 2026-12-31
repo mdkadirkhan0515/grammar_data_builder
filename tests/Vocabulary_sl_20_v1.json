@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 3,
+  "Content": [
+    {
+      "col_1_value": "Quick (দ্রুত)",
+      "col_2_value": "Fast (তাড়াতাড়ি)",
+      "col_3_value": "Slow (ধীর)",
+      "source_1_text": "Quick",
+      "source_2_text": "Fast",
+      "source_3_text": "Slow"
+    },
+    {
+      "col_1_value": "Big (বড়)",
+      "col_2_value": "Large (বিশাল)",
+      "col_3_value": "Small (ছোট)",
+      "source_1_text": "Big",
+      "source_2_text": "Large",
+      "source_3_text": "Small"
+    },
+    {
+      "col_1_value": "Happy (খুশি)",
+      "col_2_value": "Glad (আনন্দিত)",
+      "col_3_value": "Sad (দুঃখিত)",
+      "source_1_text": "Happy",
+      "source_2_text": "Glad",
+      "source_3_text": "Sad"
+    },
+    {
+      "col_1_value": "Beautiful (সুন্দর)",
+      "col_2_value": "Pretty (সুন্দর)",
+      "col_3_value": "Ugly (কুৎসিত)",
+      "source_1_text": "Beautiful",
+      "source_2_text": "Pretty",
+      "source_3_text": "Ugly"
+    },
+    {
+      "col_1_value": "Smart (বুদ্ধিমান)",
+      "col_2_value": "Clever (চতুর)",
+      "col_3_value": "Foolish (বোকা)",
+      "source_1_text": "Smart",
+      "source_2_text": "Clever",
+      "source_3_text": "Foolish"
+    },
+    {
+      "col_1_value": "Brave (সাহসী)",
+      "col_2_value": "Bold (নির্ভীক)",
+      "col_3_value": "Coward (ভীরু)",
+      "source_1_text": "Brave",
+      "source_2_text": "Bold",
+      "source_3_text": "Coward"
+    },
+    {
+      "col_1_value": "Rich (ধনী)",
+      "col_2_value": "Wealthy (সম্পদশালী)",
+      "col_3_value": "Poor (গরিব)",
+      "source_1_text": "Rich",
+      "source_2_text": "Wealthy",
+      "source_3_text": "Poor"
+    },
+    {
+      "col_1_value": "Begin (শুরু করা)",
+      "col_2_value": "Start (আরম্ভ করা)",
+      "col_3_value": "Finish (শেষ করা)",
+      "source_1_text": "Begin",
+      "source_2_text": "Start",
+      "source_3_text": "Finish"
+    },
+    {
+      "col_1_value": "End (শেষ)",
+      "col_2_value": "Finish (সমাপ্তি)",
+      "col_3_value": "Start (শুরু)",
+      "source_1_text": "End",
+      "source_2_text": "Finish",
+      "source_3_text": "Start"
+    },
+    {
+      "col_1_value": "Help (সাহায্য)",
+      "col_2_value": "Assist (সহায়তা)",
+      "col_3_value": "Hinder (বাধা দেওয়া)",
+      "source_1_text": "Help",
+      "source_2_text": "Assist",
+      "source_3_text": "Hinder"
+    },
+    {
+      "col_1_value": "Speak (কথা বলা)",
+      "col_2_value": "Talk (আলাপ করা)",
+      "col_3_value": "Listen (শোনা)",
+      "source_1_text": "Speak",
+      "source_2_text": "Talk",
+      "source_3_text": "Listen"
+    },
+    {
+      "col_1_value": "Buy (কেনা)",
+      "col_2_value": "Purchase (ক্রয় করা)",
+      "col_3_value": "Sell (বিক্রি করা)",
+      "source_1_text": "Buy",
+      "source_2_text": "Purchase",
+      "source_3_text": "Sell"
+    },
+    {
+      "col_1_value": "Easy (সহজ)",
+      "col_2_value": "Simple (সরল)",
+      "col_3_value": "Difficult (কঠিন)",
+      "source_1_text": "Easy",
+      "source_2_text": "Simple",
+      "source_3_text": "Difficult"
+    },
+    {
+      "col_1_value": "Clean (পরিষ্কার)",
+      "col_2_value": "Neat (পরিপাটি)",
+      "col_3_value": "Dirty (নোংরা)",
+      "source_1_text": "Clean",
+      "source_2_text": "Neat",
+      "source_3_text": "Dirty"
+    },
+    {
+      "col_1_value": "Strong (শক্তিশালী)",
+      "col_2_value": "Powerful (ক্ষমতাশালী)",
+      "col_3_value": "Weak (দুর্বল)",
+      "source_1_text": "Strong",
+      "source_2_text": "Powerful",
+      "source_3_text": "Weak"
+    },
+    {
+      "col_1_value": "Near (কাছে)",
+      "col_2_value": "Close (নিকটে)",
+      "col_3_value": "Far (দূরে)",
+      "source_1_text": "Near",
+      "source_2_text": "Close",
+      "source_3_text": "Far"
+    },
+    {
+      "col_1_value": "Love (ভালোবাসা)",
+      "col_2_value": "Affection (স্নেহ)",
+      "col_3_value": "Hate (ঘৃণা)",
+      "source_1_text": "Love",
+      "source_2_text": "Affection",
+      "source_3_text": "Hate"
+    },
+    {
+      "col_1_value": "Quiet (শান্ত)",
+      "col_2_value": "Silent (নীরব)",
+      "col_3_value": "Noisy (কোলাহলপূর্ণ)",
+      "source_1_text": "Quiet",
+      "source_2_text": "Silent",
+      "source_3_text": "Noisy"
+    },
+    {
+      "col_1_value": "Correct (সঠিক)",
+      "col_2_value": "Right (ঠিক)",
+      "col_3_value": "Wrong (ভুল)",
+      "source_1_text": "Correct",
+      "source_2_text": "Right",
+      "source_3_text": "Wrong"
+    },
+    {
+      "col_1_value": "Friend (বন্ধু)",
+      "col_2_value": "Companion (সঙ্গী)",
+      "col_3_value": "Enemy (শত্রু)",
+      "source_1_text": "Friend",
+      "source_2_text": "Companion",
+      "source_3_text": "Enemy"
+    }
+  ]
+}

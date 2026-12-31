@@ -1,0 +1,165 @@
+{
+  "lessons_item_id": 6,
+  "Content": [
+    {
+      "col_1_value": "You (তুমি/আপনি)",
+      "col_2_value": "Personal Pronoun (ব্যক্তিবাচক সর্বনাম)",
+      "col_3_value": "You are kind. (তুমি দয়ালু।)",
+      "source_1_text": "You",
+      "source_2_text": "Personal Pronoun",
+      "source_3_text": "You are kind."
+    },
+    {
+      "col_1_value": "I (আমি)",
+      "col_2_value": "First Person (উত্তম পুরুষ)",
+      "col_3_value": "I am a student. (আমি একজন শিক্ষার্থী।)",
+      "source_1_text": "I",
+      "source_2_text": "First Person",
+      "source_3_text": "I am a student."
+    },
+    {
+      "col_1_value": "We (আমরা)",
+      "col_2_value": "First Person (উত্তম পুরুষ)",
+      "col_3_value": "We play football. (আমরা ফুটবল খেলি।)",
+      "source_1_text": "We",
+      "source_2_text": "First Person",
+      "source_3_text": "We play football."
+    },
+    {
+      "col_1_value": "You (তুমি/তোমরা)",
+      "col_2_value": "Second Person (মধ্যম পুরুষ)",
+      "col_3_value": "You speak English. (তুমি ইংরেজি বলো।)",
+      "source_1_text": "You",
+      "source_2_text": "Second Person",
+      "source_3_text": "You speak English."
+    },
+    {
+      "col_1_value": "He (সে - পুরুষ)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "He is a doctor. (সে একজন ডাক্তার।)",
+      "source_1_text": "He",
+      "source_2_text": "Third Person",
+      "source_3_text": "He is a doctor."
+    },
+    {
+      "col_1_value": "She (সে - নারী)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "She is a teacher. (সে একজন শিক্ষিকা।)",
+      "source_1_text": "She",
+      "source_2_text": "Third Person",
+      "source_3_text": "She is a teacher."
+    },
+    {
+      "col_1_value": "It (এটি/ওটি)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "It is a bird. (এটি একটি পাখি।)",
+      "source_1_text": "It",
+      "source_2_text": "Third Person",
+      "source_3_text": "It is a bird."
+    },
+    {
+      "col_1_value": "They (তারা)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "They are happy. (তারা সুখী।)",
+      "source_1_text": "They",
+      "source_2_text": "Third Person",
+      "source_3_text": "They are happy."
+    },
+    {
+      "col_1_value": "Rahim (রহিম)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "Rahim is reading. (রহিম পড়ছে।)",
+      "source_1_text": "Rahim",
+      "source_2_text": "Third Person",
+      "source_3_text": "Rahim is reading."
+    },
+    {
+      "col_1_value": "The boy (ছেলেটি)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "The boy runs fast. (ছেলেটি দ্রুত দৌড়ায়।)",
+      "source_1_text": "The boy",
+      "source_2_text": "Third Person",
+      "source_3_text": "The boy runs fast."
+    },
+    {
+      "col_1_value": "The girl (মেয়েটি)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "The girl sings well. (মেয়েটি ভালো গান গায়।)",
+      "source_1_text": "The girl",
+      "source_2_text": "Third Person",
+      "source_3_text": "The girl sings well."
+    },
+    {
+      "col_1_value": "My father (আমার বাবা)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "My father works hard. (আমার বাবা কঠোর পরিশ্রম করেন।)",
+      "source_1_text": "My father",
+      "source_2_text": "Third Person",
+      "source_3_text": "My father works hard."
+    },
+    {
+      "col_1_value": "My mother (আমার মা)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "My mother cooks food. (আমার মা খাবার রান্না করেন।)",
+      "source_1_text": "My mother",
+      "source_2_text": "Third Person",
+      "source_3_text": "My mother cooks food."
+    },
+    {
+      "col_1_value": "The teacher (শিক্ষক)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "The teacher teaches English. (শিক্ষক ইংরেজি শেখান।)",
+      "source_1_text": "The teacher",
+      "source_2_text": "Third Person",
+      "source_3_text": "The teacher teaches English."
+    },
+    {
+      "col_1_value": "The students (শিক্ষার্থীরা)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "The students are studying. (শিক্ষার্থীরা পড়াশোনা করছে।)",
+      "source_1_text": "The students",
+      "source_2_text": "Third Person",
+      "source_3_text": "The students are studying."
+    },
+    {
+      "col_1_value": "My friend and I (আমার বন্ধু এবং আমি)",
+      "col_2_value": "First Person (উত্তম পুরুষ)",
+      "col_3_value": "My friend and I play together. (আমার বন্ধু এবং আমি একসঙ্গে খেলি।)",
+      "source_1_text": "My friend and I",
+      "source_2_text": "First Person",
+      "source_3_text": "My friend and I play together."
+    },
+    {
+      "col_1_value": "You and I (তুমি এবং আমি)",
+      "col_2_value": "First Person (উত্তম পুরুষ)",
+      "col_3_value": "You and I are friends. (তুমি এবং আমি বন্ধু।)",
+      "source_1_text": "You and I",
+      "source_2_text": "First Person",
+      "source_3_text": "You and I are friends."
+    },
+    {
+      "col_1_value": "You and he (তুমি এবং সে)",
+      "col_2_value": "Second Person (মধ্যম পুরুষ)",
+      "col_3_value": "You and he are classmates. (তুমি এবং সে সহপাঠী।)",
+      "source_1_text": "You and he",
+      "source_2_text": "Second Person",
+      "source_3_text": "You and he are classmates."
+    },
+    {
+      "col_1_value": "The children (শিশুরা)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "The children are playing. (শিশুরা খেলছে।)",
+      "source_1_text": "The children",
+      "source_2_text": "Third Person",
+      "source_3_text": "The children are playing."
+    },
+    {
+      "col_1_value": "Everyone (সবাই)",
+      "col_2_value": "Third Person (নাম পুরুষ)",
+      "col_3_value": "Everyone is welcome. (সবাই স্বাগত।)",
+      "source_1_text": "Everyone",
+      "source_2_text": "Third Person",
+      "source_3_text": "Everyone is welcome."
+    }
+  ]
+}
